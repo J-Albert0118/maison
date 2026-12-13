@@ -1,0 +1,1343 @@
+{
+    "version": "4.0.0",
+    "meta": {
+        "maison": "Maison Élégance",
+        "monedaBase": "MXN",
+        "fechaReferencia": "2026-12-09",
+        "portadaMaison": {
+            "src": "recursos/imagenes/maison/atelier_principal.jpeg",
+            "alt": "Interior del atelier de Maison Élégance con mesas de corte, maniquíes y prendas de alta costura."
+        }
+    },
+    "colecciones": [
+        {
+            "id": "coleccion_gala_01",
+            "nombre": "Noche Esmeralda",
+            "division": "Gala",
+            "temporada": "Otoño-Invierno",
+            "anio": 2026,
+            "numeroPrendas": 3,
+            "inspiracion": "Romance clásico europeo y elegancia de los palacios históricos.",
+            "descripcion": "Inspirada en el romance clásico europeo, esta línea destaca por sus caídas dramáticas en terciopelo profundo y detallados bordados artesanales dorados.",
+            "imagen": "recursos/imagenes/colecciones/gala_esmeralda.jpeg",
+            "alt": "Primer plano de la falda y cauda de un vestido de gala en terciopelo verde esmeralda con bordados dorados, cayendo sobre las escaleras de piedra de un palacio iluminado.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_gala_02",
+            "nombre": "Opulencia Barroca",
+            "division": "Gala",
+            "temporada": "Otoño-Invierno",
+            "anio": 2026,
+            "numeroPrendas": 5,
+            "inspiracion": "Arte barroco, ornamentación clásica y textiles de apariencia metálica.",
+            "descripcion": "Diseños estructurados confeccionados en brocados pesados con hilos metálicos, ideales para veladas de gala que exigen una etiqueta imponente.",
+            "imagen": "recursos/imagenes/colecciones/gala_brocado.jpeg",
+            "alt": "Muestra editorial de un pesado tejido de brocado barroco en hilos negros y bronce texturizados, desplegado sobre una mesa de madera de taller.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_novia_01",
+            "nombre": "Romance Francés",
+            "division": "Novia",
+            "temporada": "Primavera-Verano",
+            "anio": 2026,
+            "numeroPrendas": 4,
+            "inspiracion": "Romanticismo francés, naturaleza y delicadeza artesanal.",
+            "descripcion": "Siluetas fluidas y etéreas donde el encaje floral francés y las capas de tul marfil capturan la luz natural en diseños nupciales poéticos.",
+            "imagen": "recursos/imagenes/colecciones/novia_encaje.jpeg",
+            "alt": "Vestido de novia de alta costura en encaje marfil con un largo velo translúcido, exhibido en un salón parisino iluminado por el sol.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_novia_02",
+            "nombre": "Esencia Minimalista",
+            "division": "Novia",
+            "temporada": "Primavera-Verano",
+            "anio": 2026,
+            "numeroPrendas": 2,
+            "inspiracion": "Arquitectura contemporánea, líneas puras y elegancia minimalista.",
+            "descripcion": "Líneas arquitectónicas puras trabajadas en satén duquesa de gran peso, creando pliegues definidos y juegos de luz de alta sofisticación moderna.",
+            "imagen": "recursos/imagenes/colecciones/novia_minimalista.jpeg",
+            "alt": "Corpiño y drapeado estructurado de un vestido de novia de satén marfil sobre un maniquí de costura, destacando por sus líneas limpias y sombras geométricas.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_quince_01",
+            "nombre": "Fantasía de Cristal",
+            "division": "Quinceañera",
+            "temporada": "Primavera-Verano",
+            "anio": 2026,
+            "numeroPrendas": 1,
+            "inspiracion": "Fantasía, delicadeza y brillo de los cristales.",
+            "descripcion": "Líneas de ensueño compuestas por faldas majestuosas de tul en tonos rosa pastel y corsés detallados con delicada pedrería brillante.",
+            "imagen": "recursos/imagenes/colecciones/quince_rosa.jpeg",
+            "alt": "Gran falda de tul rosa empolvado con sutiles aplicaciones de pedrería fina en relieve, capturada en movimiento dentro de un atelier.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_quince_02",
+            "nombre": "Realeza Botánica",
+            "division": "Quinceañera",
+            "temporada": "Otoño-Invierno",
+            "anio": 2026,
+            "numeroPrendas": 1,
+            "inspiracion": "Naturaleza, realeza y bordados florales tridimensionales.",
+            "descripcion": "Diseños imperiales en satén de seda lavanda, decorados con bordados florales tridimensionales que reinterpretan la tradición con frescura contemporánea.",
+            "imagen": "recursos/imagenes/colecciones/quince_lavanda.jpg",
+            "alt": "Falda majestuosa de un vestido de quinceañera en satén color lavanda, adornada con bordados botánicos metalizados en la base dentro de un salón clásico.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_quince_03",
+            "nombre": "Jardín Encantado",
+            "division": "Quinceañera",
+            "temporada": "Primavera-Verano",
+            "anio": 2026,
+            "numeroPrendas": 1,
+            "inspiracion": "Jardines encantados y fantasía primaveral.",
+            "descripcion": "Colección inspirada en la frescura de los jardines en primavera.",
+            "imagen": "recursos/imagenes/prendas/quince_03_frontal.jpg",
+            "alt": "Vestido de quinceañera en tonos verde menta con detalles florales.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_quince_04",
+            "nombre": "Elegancia Celestial",
+            "division": "Quinceañera",
+            "temporada": "Otoño-Invierno",
+            "anio": 2026,
+            "numeroPrendas": 1,
+            "inspiracion": "Elegancia celestial y sofisticación minimalista.",
+            "descripcion": "Líneas pulcras en satén azul hielo.",
+            "imagen": "recursos/imagenes/prendas/quince_04_frontal.jpg",
+            "alt": "Vestido de quinceañera en satén azul hielo estructurado.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_quince_05",
+            "nombre": "Imperio Dorado",
+            "division": "Quinceañera",
+            "temporada": "Otoño-Invierno",
+            "anio": 2026,
+            "numeroPrendas": 1,
+            "inspiracion": "Lujo imperial y glamour dorado.",
+            "descripcion": "Propuestas majestuosas en tonos champaña y oro.",
+            "imagen": "recursos/imagenes/prendas/quince_05_frontal.jpg",
+            "alt": "Vestido de quinceañera en tono champaña con corsé bordado.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_quince_06",
+            "nombre": "Pasión Rubí",
+            "division": "Quinceañera",
+            "temporada": "Otoño-Invierno",
+            "anio": 2026,
+            "numeroPrendas": 1,
+            "inspiracion": "Pasión, elegancia y fuerza de carácter.",
+            "descripcion": "Diseños imponentes en tafetán satinado rojo rubí.",
+            "imagen": "recursos/imagenes/prendas/quince_06_frontal.jpg",
+            "alt": "Vestido de quinceañera en tafetán rojo rubí.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_quince_07",
+            "nombre": "Dulce Primavera",
+            "division": "Quinceañera",
+            "temporada": "Primavera-Verano",
+            "anio": 2026,
+            "numeroPrendas": 1,
+            "inspiracion": "Romanticismo, movimiento y dulzura primaveral.",
+            "descripcion": "Faldas con cascadas de volantes asimétricos de organza.",
+            "imagen": "recursos/imagenes/prendas/quince_07_frontal.jpg",
+            "alt": "Vestido de quinceañera en tono durazno suave.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_quince_08",
+            "nombre": "Noche Estelar",
+            "division": "Quinceañera",
+            "temporada": "Otoño-Invierno",
+            "anio": 2026,
+            "numeroPrendas": 1,
+            "inspiracion": "Misterio de la noche y elegancia estelar.",
+            "descripcion": "Bordados a mano con hilos metalizados dorados.",
+            "imagen": "recursos/imagenes/prendas/quince_08_frontal.jpg",
+            "alt": "Vestido de quinceañera en satén azul noche con bordados dorados.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_quince_09",
+            "nombre": "Clásica Eternidad",
+            "division": "Quinceañera",
+            "temporada": "Primavera-Verano",
+            "anio": 2026,
+            "numeroPrendas": 1,
+            "inspiracion": "Tradición, pureza y elegancia atemporal.",
+            "descripcion": "Corpiños de encaje blanco y faldas amplias de tul.",
+            "imagen": "recursos/imagenes/prendas/quince_09_frontal.jpg",
+            "alt": "Vestido de quinceañera blanco clásico.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_quince_10",
+            "nombre": "Orquídea Real",
+            "division": "Quinceañera",
+            "temporada": "Otoño-Invierno",
+            "anio": 2026,
+            "numeroPrendas": 1,
+            "inspiracion": "Romanticismo moderno y sofisticación arquitectónica.",
+            "descripcion": "Satén duquesa color orquídea con hombros caídos.",
+            "imagen": "recursos/imagenes/prendas/quince_10_frontal.jpg",
+            "alt": "Vestido de quinceañera en satén orquídea.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_quince_11",
+            "nombre": "Primavera Floral",
+            "division": "Quinceañera",
+            "temporada": "Primavera-Verano",
+            "anio": 2026,
+            "numeroPrendas": 1,
+            "inspiracion": "Primavera, flores silvestres y alegría juvenil.",
+            "descripcion": "Tul amarillo pastel decorado con pequeñas flores tridimensionales.",
+            "imagen": "recursos/imagenes/prendas/quince_11_frontal.jpg",
+            "alt": "Vestido de quinceañera en tul amarillo pastel con flores 3D.",
+            "activo": true
+        },
+        {
+            "id": "coleccion_quince_12",
+            "nombre": "Esmeralda Imperial",
+            "division": "Quinceañera",
+            "temporada": "Otoño-Invierno",
+            "anio": 2026,
+            "numeroPrendas": 1,
+            "inspiracion": "Opulencia real, elegancia clásica y majestuosidad.",
+            "descripcion": "Brocado pesado verde esmeralda con hilos de oro.",
+            "imagen": "recursos/imagenes/prendas/quince_12_frontal.jpg",
+            "alt": "Vestido de quinceañera en brocado verde esmeralda y oro.",
+            "activo": true
+        }
+    ],
+    "prendas": [
+        {
+            "id": "gala_prenda_01",
+            "temporada": "Otoño-Invierno",
+            "tipo": "Gala",
+            "nombre": "Vestido Asimétrico Terciopelo Esmeralda",
+            "division": "Gala",
+            "categoria": "Vestido de noche",
+            "coleccionId": "coleccion_gala_01",
+            "descripcion": "Elegante vestido largo de noche en terciopelo verde esmeralda. Su diseño destaca por un refinado corte asimétrico sobre un solo hombro con un detallado bordado botánico dorado en relieve que se extiende de manera continua por la parte frontal y trasera de la silueta.",
+            "inspiracion": "Romanticismo clásico europeo y ornamentación botánica.",
+            "material": "Terciopelo premium",
+            "color": "Verde esmeralda y dorado",
+            "silueta": "Columna",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/gala_01_frontal.jpg",
+                "recursos/imagenes/prendas/gala_01_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido de gala asimétrico de terciopelo verde con bordado floral dorado en el hombro, mostrado de frente sobre un maniquí.",
+                "Vista trasera del vestido de terciopelo verde esmeralda con bordado botánico dorado."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "ocasion": "Gala y eventos de etiqueta",
+                "estiloTraje": "Vestido de noche asimétrico"
+            }
+        },
+        {
+            "id": "gala_prenda_02",
+            "temporada": "Otoño-Invierno",
+            "tipo": "Gala",
+            "nombre": "Conjunto Sastre Tweed y Oro",
+            "division": "Gala",
+            "categoria": "Conjunto sastre",
+            "coleccionId": "coleccion_gala_02",
+            "descripcion": "Traje de dos piezas compuesto por una chaqueta entallada y una falda de tubo a juego. Confeccionado en tweed premium color crema y arena con sutiles filamentos dorados, pinzas estructurales y una elegante abertura trasera en la falda.",
+            "inspiracion": "Elegancia clásica de la sastrería europea.",
+            "material": "Tweed premium con filamentos dorados",
+            "color": "Crema, arena y dorado",
+            "silueta": "Entallada",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/gala_02_frontal.jpg",
+                "recursos/imagenes/prendas/gala_02_espalda.jpg"
+            ],
+            "alts": [
+                "Conjunto de alta costura de dos piezas en tweed color crema con hilos metálicos dorados, visto de frente.",
+                "Vista trasera del conjunto sastre de tweed con abertura posterior en la falda."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "ocasion": "Cócteles y eventos formales",
+                "estiloTraje": "Conjunto de chaqueta y falda"
+            }
+        },
+        {
+            "id": "gala_prenda_03",
+            "temporada": "Otoño-Invierno",
+            "tipo": "Gala",
+            "nombre": "Vestido Origami Azul Marino",
+            "division": "Gala",
+            "categoria": "Vestido de cóctel",
+            "coleccionId": "coleccion_gala_02",
+            "descripcion": "Vestido de cóctel palabra de honor estructurado en satén azul marino. Incorpora un cinturón satinado en contraste bronce, pliegues geométricos superpuestos en el torso y una espalda lisa y entallada con cierre oculto.",
+            "inspiracion": "Arte geométrico japonés y arquitectura contemporánea.",
+            "material": "Satén",
+            "color": "Azul marino y bronce",
+            "silueta": "Estructurada con falda geométrica",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/gala_03_frontal.jpg",
+                "recursos/imagenes/prendas/gala_03_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido corto palabra de honor en satén azul marino con un fajín bronce y drapeado geométrico frontal.",
+                "Vista posterior del vestido azul marino con espalda lisa y cierre oculto."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "ocasion": "Cócteles y eventos de gala",
+                "estiloTraje": "Vestido de cóctel estructurado"
+            }
+        },
+        {
+            "id": "gala_prenda_04",
+            "temporada": "Otoño-Invierno",
+            "tipo": "Gala",
+            "nombre": "Vestido de Gala Drapeado Rubí",
+            "division": "Gala",
+            "categoria": "Vestido de noche",
+            "coleccionId": "coleccion_gala_02",
+            "descripcion": "Imponente vestido de etiqueta elaborado en satén duquesa color rojo rubí. Presenta un escote de corazón con pliegues cruzados manuales en la cintura y un clásico sistema de ajuste tipo corsé con cordones entrelazados en la espalda.",
+            "inspiracion": "Glamour clásico y elegancia de alta costura.",
+            "material": "Satén duquesa",
+            "color": "Rojo rubí",
+            "silueta": "Princesa",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/gala_04_frontal.jpg",
+                "recursos/imagenes/prendas/gala_04_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido de fiesta largo en satén rojo rubí brillante con drapeado manual en la cintura.",
+                "Vista posterior del vestido rojo rubí con ajuste de corsé y cordones entrelazados."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "ocasion": "Gala y eventos de etiqueta",
+                "estiloTraje": "Vestido de noche con corsé"
+            }
+        },
+        {
+            "id": "gala_prenda_05",
+            "temporada": "Otoño-Invierno",
+            "tipo": "Gala",
+            "nombre": "Vestido Lencero de Seda y Encaje",
+            "division": "Gala",
+            "categoria": "Vestido de noche",
+            "coleccionId": "coleccion_gala_01",
+            "descripcion": "Exquisito vestido de noche de silueta fluida tipo lencero, confeccionado en satén de seda gris carbón profundo. El escote frontal y el pronunciado escote caído de la espalda están terminados con un fino encaje chantilly negro translúcido.",
+            "inspiracion": "Elegancia minimalista y sensualidad clásica.",
+            "material": "Satén de seda y encaje Chantilly",
+            "color": "Gris carbón y negro",
+            "silueta": "Lencera fluida",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/gala_05_frontal.jpg",
+                "recursos/imagenes/prendas/gala_05_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido lencero de seda gris carbón con escote frontal de encaje negro.",
+                "Vista trasera del vestido de seda con espalda baja y transparencias florales."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "ocasion": "Eventos nocturnos y cócteles",
+                "estiloTraje": "Vestido lencero de noche"
+            }
+        },
+        {
+            "id": "gala_prenda_06",
+            "temporada": "Otoño-Invierno",
+            "tipo": "Gala",
+            "nombre": "Blusa Plisada y Pantalón Sastre",
+            "division": "Gala",
+            "categoria": "Conjunto formal",
+            "coleccionId": "coleccion_gala_02",
+            "descripcion": "Atuendo contemporáneo de gala que combina una blusa romántica de organza plisada color blanco roto con puños detallados, junto con un pantalón sastre de tiro alto en lana fina negra. La espalda cuenta con una sutil abertura en forma de lágrima en el cuello.",
+            "inspiracion": "Sastrería contemporánea y romanticismo victoriano.",
+            "material": "Organza y lana fina",
+            "color": "Blanco roto y negro",
+            "silueta": "Entallada y recta",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/gala_06_frontal.jpg",
+                "recursos/imagenes/prendas/gala_06_espalda.jpg"
+            ],
+            "alts": [
+                "Blusa elegante de organza blanca con plisado vertical y pantalón negro de sastrería.",
+                "Vista posterior de la blusa de organza con abertura en forma de lágrima y botón en el cuello."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "ocasion": "Eventos formales y cenas de gala",
+                "estiloTraje": "Conjunto de blusa y pantalón sastre"
+            }
+        },
+        {
+            "id": "gala_prenda_07",
+            "temporada": "Otoño-Invierno",
+            "tipo": "Gala",
+            "nombre": "Abrigo de Gala Brocado de Bronce",
+            "division": "Gala",
+            "categoria": "Abrigo de gala",
+            "coleccionId": "coleccion_gala_02",
+            "descripcion": "Una pieza de abrigo editorial confeccionada en un pesado brocado color bronce metálico. Presenta solapas estructuradas de sastre, un cinturón ajustable y un patrón ornamental continuo de hojas tejidas en hilos de oro viejo por ambos lados.",
+            "inspiracion": "Ornamentación barroca y sastrería europea.",
+            "material": "Brocado metálico",
+            "color": "Bronce y oro viejo",
+            "silueta": "Entallada y estructurada",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/gala_07_frontal.jpg",
+                "recursos/imagenes/prendas/gala_07_espalda.jpg"
+            ],
+            "alts": [
+                "Abrigo largo entallado de brocado metálico bronce con grabados ornamentales florales y cinturón, fotografiado de frente.",
+                "Vista trasera del abrigo de brocado bronce con patrón ornamental continuo y cinturón ajustable."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "ocasion": "Eventos de etiqueta y galas",
+                "estiloTraje": "Abrigo editorial de alta costura"
+            }
+        },
+        {
+            "id": "gala_prenda_08",
+            "temporada": "Otoño-Invierno",
+            "tipo": "Gala",
+            "nombre": "Vestido de Tul Capas Amatista",
+            "division": "Gala",
+            "categoria": "Vestido de noche",
+            "coleccionId": "coleccion_gala_01",
+            "descripcion": "Vestido de fiesta con silueta en A en tono amatista profundo. El corpiño cuenta con un delicado escote de ilusión translúcido con aplicaciones botánicas de pedrería y cristales que decoran el pecho y envuelven la espalda sobre una falda vaporosa de tul.",
+            "inspiracion": "Naturaleza nocturna y elegancia romántica.",
+            "material": "Tul, pedrería y cristales",
+            "color": "Amatista",
+            "silueta": "Línea A",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/gala_08_frontal.jpg",
+                "recursos/imagenes/prendas/gala_08_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido de gala morado amatista de tul con falda vaporosa y corpiño bordado con pedrería, vista frontal.",
+                "Vista trasera del vestido amatista con aplicaciones botánicas y escote de ilusión."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "ocasion": "Galas y celebraciones nocturnas",
+                "estiloTraje": "Vestido de noche con pedrería"
+            }
+        },
+        {
+            "id": "novia_prenda_01",
+            "temporada": "Primavera-Verano",
+            "tipo": "Novia",
+            "nombre": "Vestido Romántico en Encaje Floral",
+            "division": "Novia",
+            "categoria": "Vestido de novia",
+            "coleccionId": "coleccion_novia_01",
+            "descripcion": "Un romántico diseño nupcial de silueta en A confeccionado en fino encaje francés con motivos botánicos. Cuenta con mangas largas translúcidas, un delicado escote en V y una espalda baja de efecto ilusión cerrada por una hilera de botones de perla.",
+            "inspiracion": "Romanticismo francés y naturaleza.",
+            "material": "Encaje francés y tul",
+            "color": "Marfil",
+            "silueta": "Línea A",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/novia_01_frontal.jpg",
+                "recursos/imagenes/prendas/novia_01_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido de novia de encaje floral con mangas largas, mostrando la silueta frontal en V.",
+                "Espalda translúcida del vestido nupcial con botonadura fina de perlas."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "tipoCola": "Cauda ligera",
+                "escote": "Escote en V"
+            }
+        },
+        {
+            "id": "novia_prenda_02",
+            "temporada": "Primavera-Verano",
+            "tipo": "Novia",
+            "nombre": "Vestido de Gala Satén Minimalista",
+            "division": "Novia",
+            "categoria": "Vestido de novia",
+            "coleccionId": "coleccion_novia_02",
+            "descripcion": "Diseño de alta costura de líneas puras y arquitectónicas elaborado en pesado satén duquesa color marfil. Presenta un corpiño estructurado con escote palabra de honor en corazón y una majestuosa falda lisa que cae en una cauda catedral con pliegues definidos.",
+            "inspiracion": "Arquitectura contemporánea y minimalismo.",
+            "material": "Satén duquesa",
+            "color": "Marfil",
+            "silueta": "Princesa",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/novia_02_frontal.jpg",
+                "recursos/imagenes/prendas/novia_02_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido nupcial liso de satén duquesa con escote palabra de honor y falda estructurada, vista frontal.",
+                "Vista trasera de la cauda catedral con botones centrales y pliegues definidos."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "tipoCola": "Cauda catedral",
+                "escote": "Palabra de honor en forma de corazón"
+            }
+        },
+        {
+            "id": "novia_prenda_03",
+            "temporada": "Primavera-Verano",
+            "tipo": "Novia",
+            "nombre": "Vestido Bohemio en Chifón Plisado",
+            "division": "Novia",
+            "categoria": "Vestido de novia",
+            "coleccionId": "coleccion_novia_01",
+            "descripcion": "De estética fluida y poética, este modelo de silueta evasé destaca por su confección en chifón plisado vertical. Cuenta con mangas caídas semitransparentes sobre los hombros y un escote drapeado en la espalda que se extiende en una cauda ligera.",
+            "inspiracion": "Estilo bohemio y romanticismo natural.",
+            "material": "Chifón plisado",
+            "color": "Marfil",
+            "silueta": "Evasé",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/novia_03_frontal.jpg",
+                "recursos/imagenes/prendas/novia_03_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido de novia de estilo bohemio en chifón fluido con mangas caídas, vista frontal.",
+                "Vista posterior del vestido bohemio con espalda baja y sutil drapeado."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "tipoCola": "Cauda ligera",
+                "escote": "Escote drapeado"
+            }
+        },
+        {
+            "id": "novia_prenda_04",
+            "temporada": "Primavera-Verano",
+            "tipo": "Novia",
+            "nombre": "Vestido Sirena con Bordado Botánico",
+            "division": "Novia",
+            "categoria": "Vestido de novia",
+            "coleccionId": "coleccion_novia_01",
+            "descripcion": "Vestido entallado de silueta sirena con un intrincado bordado de pedrería y motivos florales en plata y cristal sobre el torso. El diseño incorpora tirantes delgados, una espalda descubierta y una falda baja texturizada en capas de tul asimétricas.",
+            "inspiracion": "Jardines románticos y ornamentación floral.",
+            "material": "Tul, pedrería y cristales",
+            "color": "Marfil, plata y cristal",
+            "silueta": "Sirena",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/novia_04_frontal.jpg",
+                "recursos/imagenes/prendas/novia_04_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido de novia corte sirena con bordados de pedrería fina en relieve, vista frontal.",
+                "Vista trasera del vestido sirena con espalda descubierta y detalles bordados."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "tipoCola": "Cauda texturizada",
+                "escote": "Escote con tirantes delgados"
+            }
+        },
+        {
+            "id": "novia_prenda_05",
+            "temporada": "Primavera-Verano",
+            "tipo": "Novia",
+            "nombre": "Vestido Sastre con Cuello Alto",
+            "division": "Novia",
+            "categoria": "Vestido de novia",
+            "coleccionId": "coleccion_novia_02",
+            "descripcion": "Elegancia clásica refinada. Vestido de corte recto confeccionado en crepé de seda con cuello alto cerrado, mangas largas entalladas y un fajín sutil que define la cintura. La espalda se corona con botones forrados en la misma tela que recorren toda la espina dorsal.",
+            "inspiracion": "Elegancia clásica y sastrería refinada.",
+            "material": "Crepé de seda",
+            "color": "Marfil",
+            "silueta": "Recta",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/novia_05_frontal.jpg",
+                "recursos/imagenes/prendas/novia_05_espalda.jpg"
+            ],
+            "alts": [
+                "Diseño nupcial sobrio de crepé con cuello alto y manga larga, vista frontal.",
+                "Vista posterior del vestido con botonadura continua y botones forrados."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "tipoCola": "Sin cauda",
+                "escote": "Cuello alto cerrado"
+            }
+        },
+        {
+            "id": "novia_prenda_06",
+            "temporada": "Primavera-Verano",
+            "tipo": "Novia",
+            "nombre": "Vestido Editorial en Tul Joya",
+            "division": "Novia",
+            "categoria": "Vestido de novia",
+            "coleccionId": "coleccion_novia_01",
+            "descripcion": "Un glamuroso vestido de fiesta con escote en V pronunciado cubierto de sutiles aplicaciones de cristal y microperlas brillantes. La falda en capas de tul sedoso ofrece un movimiento vaporoso único, complementado por tirantes dobles cruzados en la espalda.",
+            "inspiracion": "Brillo delicado y romanticismo contemporáneo.",
+            "material": "Tul sedoso, cristales y microperlas",
+            "color": "Marfil",
+            "silueta": "Línea A",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/novia_06_frontal.jpg",
+                "recursos/imagenes/prendas/novia_06_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido de novia con tirantes y falda vaporosa de tul, destacando la pedrería delantera.",
+                "Vista posterior del vestido con tirantes dobles cruzados y escote en V."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "tipoCola": "Cauda fluida",
+                "escote": "Escote en V"
+            }
+        },
+        {
+            "id": "quince_prenda_01",
+            "temporada": "Primavera-Verano",
+            "tipo": "Quince",
+            "nombre": "Vestido Princesa Tul Rosa Empolvado",
+            "division": "Quinceañera",
+            "categoria": "Vestido de quinceañera",
+            "coleccionId": "coleccion_quince_01",
+            "descripcion": "Un diseño de ensueño con corpiño de escote corazón ornamentado con fina pedrería plateada y una espectacular falda de tul en capas asimétricas. La espalda incorpora un corsé clásico ajustable con agujetas satinadas.",
+            "inspiracion": "Fantasía de princesa y delicadeza romántica.",
+            "material": "Tul premium, pedrería y satén",
+            "color": "Rosa empolvado y plata",
+            "silueta": "Princesa",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/quince_01_frontal.jpg",
+                "recursos/imagenes/prendas/quince_01_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido de quinceañera estilo princesa en tul rosa empolvado, mostrando el corsé bordado al frente.",
+                "Vista trasera del vestido rosa empolvado con ajuste de corsé mediante agujetas satinadas."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "lineaTematica": "Fantasía de Cristal",
+                "complementosAdmitidos": []
+            }
+        },
+        {
+            "id": "quince_prenda_02",
+            "temporada": "Otoño-Invierno",
+            "tipo": "Quince",
+            "nombre": "Vestido Real Lavanda Satén",
+            "division": "Quinceañera",
+            "categoria": "Vestido de quinceañera",
+            "coleccionId": "coleccion_quince_02",
+            "descripcion": "Elegante vestido de falda majestuosa en satén color lavanda. El diseño se acentúa con delicados bordados botánicos plateados que recorren el corpiño y la base de la falda, cerrando en la espalda con una costura entallada impecable.",
+            "inspiracion": "Realeza y naturaleza en una propuesta contemporánea.",
+            "material": "Satén y bordados metálicos",
+            "color": "Lavanda y plata",
+            "silueta": "Princesa",
+            "precioBase": 0,
+            "imagenes": [
+                "recursos/imagenes/prendas/quince_02_frontal.jpg",
+                "recursos/imagenes/prendas/quince_02_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido de quinceañera en satén lavanda con bordados florales plateados, vista frontal.",
+                "Vista posterior del vestido lavanda con espalda entallada y acabados de alta costura."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "lineaTematica": "Realeza Botánica",
+                "complementosAdmitidos": []
+            }
+        },
+        {
+        "id": "quince_prenda_03",
+        "temporada": "Primavera-Verano",
+        "tipo": "Quince",
+        "nombre": "Vestido Fantasía Menta con Flores 3D",
+        "division": "Quinceañera",
+        "categoria": "Vestido de quinceañera",
+        "coleccionId": "coleccion_quince_03",
+        "descripcion": "Romántico vestido evasé en tono verde menta pastel. Destaca por sus tirantes florales y una cascada de aplicaciones de flores tridimensionales que descienden orgánicamente por el corpiño y la falda de tul en capas flotantes.",
+        "inspiracion": "Jardines encantados y fantasía primaveral.",
+        "material": "Tul premium y aplicaciones florales 3D",
+        "color": "Verde menta pastel",
+        "silueta": "Evasé",
+        "precioBase": 0,
+        "imagenes": [
+            "recursos/imagenes/prendas/quince_03_frontal.jpg",
+            "recursos/imagenes/prendas/quince_03_espalda.jpg"
+        ],
+        "alts": [
+            "Vestido de quinceañera color verde menta con flores tridimensionales aplicadas en tirantes y corpiño, vista frontal.",
+            "Vista trasera del vestido verde menta con aplicaciones florales y falda de tul en capas."
+        ],
+        "disponibilidad": "Disponible",
+        "activo": true,
+        "complementosPermitidos": [],
+        "especifico": {
+            "lineaTematica": "Jardín Encantado",
+            "complementosAdmitidos": []
+        }
+    },
+    {
+        "id": "quince_prenda_04",
+        "temporada": "Otoño-Invierno",
+        "tipo": "Quince",
+        "nombre": "Vestido Satén Azul Hielo con Gran Moño",
+        "division": "Quinceañera",
+        "categoria": "Vestido de quinceañera",
+        "coleccionId": "coleccion_quince_04",
+        "descripcion": "Diseño de alta costura estructurado en satén azul cielo. Presenta un corpiño liso entallado con cintura vasca y una falda limpia de pliegues anchos. La espalda se corona con un majestuoso moño XL desmontable.",
+        "inspiracion": "Elegancia celestial y sofisticación minimalista.",
+        "material": "Satén de alta calidad",
+        "color": "Azul hielo",
+        "silueta": "Princesa",
+        "precioBase": 0,
+        "imagenes": [
+            "recursos/imagenes/prendas/quince_04_frontal.jpg",
+            "recursos/imagenes/prendas/quince_04_espalda.jpg"
+        ],
+        "alts": [
+            "Vestido de satén azul claro con corpiño liso y falda de pliegues anchos, vista frontal.",
+            "Vista trasera del vestido azul hielo con majestuoso moño ornamental XL desmontable."
+        ],
+        "disponibilidad": "Disponible",
+        "activo": true,
+        "complementosPermitidos": [],
+        "especifico": {
+            "lineaTematica": "Elegancia Celestial",
+            "complementosAdmitidos": []
+        }
+    },
+    {
+        "id": "quince_prenda_05",
+        "temporada": "Otoño-Invierno",
+        "tipo": "Quince",
+        "nombre": "Vestido Imperial Champaña Tul",
+        "division": "Quinceañera",
+        "categoria": "Vestido de quinceañera",
+        "coleccionId": "coleccion_quince_05",
+        "descripcion": "Espectacular vestido en tono champaña y oro texturizado. El corsé palabra de honor está meticulosamente recubierto de pedrería y encaje metalizado que se desvanece suavemente sobre una falda vaporosa de tul premium.",
+        "inspiracion": "Lujo imperial y glamour dorado.",
+        "material": "Tul premium, encaje metalizado y pedrería",
+        "color": "Champaña y oro",
+        "silueta": "Princesa",
+        "precioBase": 0,
+        "imagenes": [
+            "recursos/imagenes/prendas/quince_05_frontal.jpg",
+            "recursos/imagenes/prendas/quince_05_espalda.jpg"
+        ],
+        "alts": [
+            "Vestido de fiesta color champaña con corpiño de pedrería dorada resplandeciente, vista frontal.",
+            "Vista trasera del vestido champaña con detalles de encaje metalizado y falda de tul."
+        ],
+        "disponibilidad": "Disponible",
+        "activo": true,
+        "complementosPermitidos": [],
+        "especifico": {
+            "lineaTematica": "Imperio Dorado",
+            "complementosAdmitidos": []
+        }
+    },
+    {
+        "id": "quince_prenda_06",
+        "temporada": "Otoño-Invierno",
+        "tipo": "Quince",
+        "nombre": "Vestido Minimalista Rojo Rubí",
+        "division": "Quinceañera",
+        "categoria": "Vestido de quinceañera",
+        "coleccionId": "coleccion_quince_06",
+        "descripcion": "Una pieza imponente confeccionada en tafetán satinado rojo rubí. De silueta palabra de honor recta y líneas puras, cuenta con una falda de corte princesa de gran volumen que se ajusta en la espalda mediante un corsé tradicional.",
+        "inspiracion": "Pasión, elegancia y fuerza de carácter.",
+        "material": "Tafetán satinado",
+        "color": "Rojo rubí",
+        "silueta": "Princesa",
+        "precioBase": 0,
+        "imagenes": [
+            "recursos/imagenes/prendas/quince_06_frontal.jpg",
+            "recursos/imagenes/prendas/quince_06_espalda.jpg"
+        ],
+        "alts": [
+            "Vestido de quinceañera rojo rubí liso y brillante con escote palabra de honor, vista frontal.",
+            "Vista trasera del vestido rojo rubí con corsé tradicional ajustable y falda de gran volumen."
+        ],
+        "disponibilidad": "Disponible",
+        "activo": true,
+        "complementosPermitidos": [],
+        "especifico": {
+            "lineaTematica": "Pasión Rubí",
+            "complementosAdmitidos": []
+        }
+    },
+    {
+        "id": "quince_prenda_07",
+        "temporada": "Primavera-Verano",
+        "tipo": "Quince",
+        "nombre": "Vestido Volantes Organza Durazno",
+        "division": "Quinceañera",
+        "categoria": "Vestido de quinceañera",
+        "coleccionId": "coleccion_quince_07",
+        "descripcion": "Vestido de quinceañera en tono durazno suave. El corpiño de escote corazón drapeado da paso a una espectacular falda con cascadas de volantes asimétricos de organza, ajustándose atrás con cintas entrelazadas.",
+        "inspiracion": "Romanticismo, movimiento y dulzura primaveral.",
+        "material": "Organza, tul y satén",
+        "color": "Durazno suave",
+        "silueta": "Princesa con volantes",
+        "precioBase": 0,
+        "imagenes": [
+            "recursos/imagenes/prendas/quince_07_frontal.jpg",
+            "recursos/imagenes/prendas/quince_07_espalda.jpg"
+        ],
+        "alts": [
+            "Vestido color durazno con corpiño drapeado y falda de volantes escalonados de organza, vista frontal.",
+            "Vista trasera del vestido durazno con cintas entrelazadas y detalles de volantes."
+        ],
+        "disponibilidad": "Disponible",
+        "activo": true,
+        "complementosPermitidos": [],
+        "especifico": {
+            "lineaTematica": "Dulce Primavera",
+            "complementosAdmitidos": []
+        }
+    },
+    {
+        "id": "quince_prenda_08",
+        "temporada": "Otoño-Invierno",
+        "tipo": "Quince",
+        "nombre": "Vestido Azul Marino Destellos de Oro",
+        "division": "Quinceañera",
+        "categoria": "Vestido de quinceañera",
+        "coleccionId": "coleccion_quince_08",
+        "descripcion": "Diseño majestuoso en satén azul noche. El torso de tirantes anchos y cuello redondo está suntuosamente bordado a mano con hilos metalizados dorados simulando destellos estelares, patrón que se repite de forma continua en la espalda.",
+        "inspiracion": "Misterio de la noche y elegancia de un cielo estrellado.",
+        "material": "Satén y bordados con hilos metalizados",
+        "color": "Azul marino y oro",
+        "silueta": "Princesa",
+        "precioBase": 0,
+        "imagenes": [
+            "recursos/imagenes/prendas/quince_08_frontal.jpeg",
+            "recursos/imagenes/prendas/quince_08_espalda.jpeg"
+        ],
+        "alts": [
+            "Vestido azul marino de quinceañera con bordados dorados barrocos radiantes en el corpiño, vista frontal.",
+            "Vista trasera del vestido azul noche con bordados dorados continuos y detalles ornamentales."
+        ],
+        "disponibilidad": "Disponible",
+        "activo": true,
+        "complementosPermitidos": [],
+        "especifico": {
+            "lineaTematica": "Noche Estelar",
+            "complementosAdmitidos": []
+        }
+    },
+    {
+        "id": "quince_prenda_09",
+        "temporada": "Primavera-Verano",
+        "tipo": "Quince",
+        "nombre": "Vestido Clásico Blanco Encaje y Tul",
+        "division": "Quinceañera",
+        "categoria": "Vestido de quinceañera",
+        "coleccionId": "coleccion_quince_09",
+        "descripcion": "Una opción tradicional refinada. Combina un corpiño de encaje blanco con mangas cortas tipo casquillo y cinturón de pedrería fina con una amplia falda de tul. La espalda presenta un efecto ilusión semitransparente con botonadura central.",
+        "inspiracion": "Tradición, pureza y elegancia atemporal.",
+        "material": "Encaje, tul premium y pedrería",
+        "color": "Blanco",
+        "silueta": "Princesa",
+        "precioBase": 0,
+        "imagenes": [
+            "recursos/imagenes/prendas/quince_09_frontal.jpeg",
+            "recursos/imagenes/prendas/quince_09_espalda.jpeg"
+        ],
+        "alts": [
+            "Vestido de quinceañera blanco clásico con corpiño de encaje, mangas cortas y falda de tul, vista frontal.",
+            "Vista trasera del vestido blanco con espalda de efecto ilusión translúcido y botonadura central."
+        ],
+        "disponibilidad": "Disponible",
+        "activo": true,
+        "complementosPermitidos": [],
+        "especifico": {
+            "lineaTematica": "Clásica Eternidad",
+            "complementosAdmitidos": []
+        }
+    },
+    {
+        "id": "quince_prenda_10",
+        "temporada": "Otoño-Invierno",
+        "tipo": "Quince",
+        "nombre": "Vestido Elegante Orquídea Drapeado",
+        "division": "Quinceañera",
+        "categoria": "Vestido de quinceañera",
+        "coleccionId": "coleccion_quince_10",
+        "descripcion": "Confeccionado en satén duquesa color orquídea o malva. El diseño cuenta con un moderno escote de hombros caídos cruzado a mano y pliegues arquitectónicos en la falda que realzan el volumen, complementado con ajuste de corsé trasero.",
+        "inspiracion": "Romanticismo moderno y sofisticación arquitectónica.",
+        "material": "Satén duquesa",
+        "color": "Orquídea y malva",
+        "silueta": "Princesa estructurada",
+        "precioBase": 0,
+        "imagenes": [
+            "recursos/imagenes/prendas/quince_10_frontal.jpeg",
+            "recursos/imagenes/prendas/quince_10_espalda.jpeg"
+        ],
+        "alts": [
+            "Vestido color orquídea con escote de hombros caídos y drapeado estructurado, vista frontal.",
+            "Vista trasera del vestido orquídea con corsé ajustable y acabados de satén duquesa."
+        ],
+        "disponibilidad": "Disponible",
+        "activo": true,
+        "complementosPermitidos": [],
+        "especifico": {
+            "lineaTematica": "Orquídea Real",
+            "complementosAdmitidos": []
+        }
+    },
+    {
+        "id": "quince_prenda_11",
+        "temporada": "Primavera-Verano",
+        "tipo": "Quince",
+        "nombre": "Vestido Primavera Amarillo Flores 3D",
+        "division": "Quinceañera",
+        "categoria": "Vestido de quinceañera",
+        "coleccionId": "coleccion_quince_11",
+        "descripcion": "Luminoso vestido en tul amarillo pastel ideal para colecciones de primavera. El corpiño de cuello redondo y tirantes delgados está decorado con pequeñas flores tridimensionales en tonos rosa y lila que se esparcen con delicadeza por la falda.",
+        "inspiracion": "Primavera, flores silvestres y alegría juvenil.",
+        "material": "Tul premium y aplicaciones florales 3D",
+        "color": "Amarillo pastel, rosa y lila",
+        "silueta": "Princesa",
+        "precioBase": 0,
+        "imagenes": [
+            "recursos/imagenes/prendas/quince_11_frontal.jpeg",
+            "recursos/imagenes/prendas/quince_11_espalda.jpeg"
+        ],
+        "alts": [
+            "Vestido de tul amarillo suave cubierto de pequeñas flores 3D en tonos pastel, vista frontal.",
+            "Vista trasera del vestido amarillo pastel con aplicaciones florales tridimensionales y falda de tul."
+        ],
+        "disponibilidad": "Disponible",
+        "activo": true,
+        "complementosPermitidos": [],
+        "especifico": {
+            "lineaTematica": "Primavera Floral",
+            "complementosAdmitidos": []
+        }
+    },
+    {
+        "id": "quince_prenda_12",
+        "temporada": "Otoño-Invierno",
+        "tipo": "Quince",
+        "nombre": "Vestido Brocado Esmeralda y Oro",
+        "division": "Quinceañera",
+        "categoria": "Vestido de quinceañera",
+        "coleccionId": "coleccion_quince_12",
+        "descripcion": "Una imponente pieza de alta costura elaborada en brocado pesado verde esmeralda con intrincados patrones damascos tejidos en hilos de oro. Presenta un escote halter cruzado al cuello y una elegante espalda descubierta en forma de gota.",
+        "inspiracion": "Opulencia real, elegancia clásica y majestuosidad.",
+        "material": "Brocado pesado con hilos de oro",
+        "color": "Verde esmeralda y oro",
+        "silueta": "Princesa estructurada",
+        "precioBase": 0,
+        "imagenes": [
+            "recursos/imagenes/prendas/quince_12_frontal.jpeg",
+            "recursos/imagenes/prendas/quince_12_espalda.jpeg"
+        ],
+        "alts": [
+            "Vestido de gala de brocado verde esmeralda y oro con cuello halter y patrones damascos, vista frontal.",
+            "Vista trasera del vestido esmeralda y oro con elegante espalda descubierta en forma de gota."
+        ],
+        "disponibilidad": "Disponible",
+        "activo": true,
+        "complementosPermitidos": [],
+        "especifico": {
+            "lineaTematica": "Esmeralda Imperial",
+            "complementosAdmitidos": []
+        }
+    }
+    ],
+    "clientes": [
+        {
+            "id": "CLI-001",
+            "nombre": "",
+            "correo": "",
+            "telefono": ""
+        },
+        {
+            "id": "CLI-002",
+            "nombre": "",
+            "correo": "",
+            "telefono": ""
+        },
+        {
+            "id": "CLI-003",
+            "nombre": "",
+            "correo": "",
+            "telefono": ""
+        }
+    ],
+    "tecnicas": [
+        {
+            "id": "TEC-001",
+            "tipo": "tecnica",
+            "titulo": "Bordado de Alta Costura a Mano",
+            "descripcion": "Uso de bastidores tradicionales y agujas finas para entrelazar hilos metálicos dorados sobre terciopelo, creando relieves botánicos tridimensionales.",
+            "imagenes": [
+                "recursos/imagenes/editorial/tecnica_bordado.jpeg"
+            ],
+            "alts": [
+                "Artesano bordando flores doradas sobre terciopelo verde esmeralda."
+            ],
+            "fecha": "2026-06-15",
+            "estado": "activo",
+            "prendasIds": [
+                "gala_prenda_01"
+            ]
+        },
+        {
+            "id": "TEC-002",
+            "tipo": "tecnica",
+            "titulo": "Aplicación de Pedrería Fina",
+            "descripcion": "Fijación artesanal de cristales facetados, microperlas y canutillos brillantes sobre gasas y tules.",
+            "imagenes": [
+                "recursos/imagenes/editorial/tecnica_pedreria.jpeg"
+            ],
+            "alts": [
+                "Aplicación manual de perlas y cristales sobre tul transparente."
+            ],
+            "fecha": "2026-07-12",
+            "estado": "activo",
+            "prendasIds": [
+                "quince_prenda_01",
+                "quince_prenda_05",
+                "novia_prenda_04"
+            ]
+        },
+        {
+            "id": "TEC-003",
+            "tipo": "tecnica",
+            "titulo": "Manipulación e Incrustación de Encaje",
+            "descripcion": "Corte manual de motivos florales en encaje Chantilly y guipur francés para su ensamblaje sobre vestidos nupciales.",
+            "imagenes": [
+                "recursos/imagenes/editorial/tecnica_encaje.jpeg"
+            ],
+            "alts": [
+                "Recorte artesanal de encaje floral blanco para un vestido de novia."
+            ],
+            "fecha": "2026-07-19",
+            "estado": "activo",
+            "prendasIds": [
+                "novia_prenda_01",
+                "novia_prenda_04"
+            ]
+        },
+        {
+            "id": "TEC-004",
+            "tipo": "tecnica",
+            "titulo": "Drapeado y Modelado sobre Maniquí",
+            "descripcion": "Modelado tridimensional directamente sobre el maniquí para crear pliegues y siluetas mediante la manipulación de satén y tafetán.",
+            "imagenes": [
+                "recursos/imagenes/editorial/tecnica_drapeado.jpeg"
+            ],
+            "alts": [
+                "Costurera modelando pliegues de satén rojo sobre un maniquí."
+            ],
+            "fecha": "2026-07-26",
+            "estado": "activo",
+            "prendasIds": [
+                "gala_prenda_04",
+                "gala_prenda_03",
+                "quince_prenda_10"
+            ]
+        },
+        {
+            "id": "TEC-005",
+            "tipo": "tecnica",
+            "titulo": "Patronaje y Trazo Arquitectónico",
+            "descripcion": "Desarrollo y escalado geométrico de patrones utilizando reglas de sastre, curvas y herramientas de precisión.",
+            "imagenes": [
+                "recursos/imagenes/editorial/tecnica_patronaje.jpeg"
+            ],
+            "alts": [
+                "Trazado de patrones de alta costura sobre papel kraft."
+            ],
+            "fecha": "2026-08-02",
+            "estado": "activo",
+            "prendasIds": []
+        },
+        {
+            "id": "TEC-006",
+            "tipo": "tecnica",
+            "titulo": "Confección y Costura Estructural",
+            "descripcion": "Unión de piezas textiles mediante costuras de precisión y control de tensión para conservar la estructura de tejidos delicados.",
+            "imagenes": [
+                "recursos/imagenes/editorial/tecnica_costura.jpeg"
+            ],
+            "alts": [
+                "Confección de una pieza de seda marfil en una máquina de coser."
+            ],
+            "fecha": "2026-08-09",
+            "estado": "activo",
+            "prendasIds": []
+        }
+    ],
+    "eventos": [
+        {
+            "id": "EVT-001",
+            "tipo": "evento",
+            "titulo": "Pasarela Anual Haute Couture",
+            "descripcion": "Presentación oficial de la colección de gala durante una pasarela de alta costura, destacando siluetas majestuosas y textiles fluidos.",
+            "imagenes": [
+                "recursos/imagenes/editorial/evento_pasarela.jpeg"
+            ],
+            "alts": [
+                "Modelo desfilando con un vestido de gala verde y dorado."
+            ],
+            "fecha": "2026-09-20",
+            "estado": "realizado",
+            "prendasIds": [
+                "gala_prenda_01",
+                "gala_prenda_04",
+                "gala_prenda_07"
+            ]
+        },
+        {
+            "id": "EVT-002",
+            "tipo": "evento",
+            "titulo": "Exposición Retrospectiva en el Palacio",
+            "descripcion": "Exhibición de piezas históricas y vestidos nupciales representativos de la maison en un espacio de inspiración clásica.",
+            "imagenes": [
+                "recursos/imagenes/editorial/evento_exposicion.jpeg"
+            ],
+            "alts": [
+                "Exposición de vestidos de novia y alta costura en un salón clásico."
+            ],
+            "fecha": "2027-03-15",
+            "estado": "proximo",
+            "prendasIds": [
+                "novia_prenda_01",
+                "novia_prenda_02"
+            ]
+        },
+        {
+            "id": "EVT-003",
+            "tipo": "evento",
+            "titulo": "Pruebas Privadas y Citas de Atelier",
+            "descripcion": "Sesiones personalizadas donde diseñadores y costureras realizan ajustes y pruebas de prendas de alta costura.",
+            "imagenes": [
+                "recursos/imagenes/editorial/evento_prueba.jpg"
+            ],
+            "alts": [
+                "Prueba de vestido de novia frente a un espejo de tres hojas."
+            ],
+            "fecha": "2027-05-22",
+            "estado": "proximo",
+            "prendasIds": [
+                "novia_prenda_01",
+                "novia_prenda_02",
+                "quince_prenda_01"
+            ]
+        },
+        {
+            "id": "EVT-004",
+            "tipo": "evento",
+            "titulo": "Lanzamiento Exclusivo y Cóctel de Gala",
+            "descripcion": "Velada privada para presentar nuevas propuestas de diseño y celebrar las innovaciones textiles de la temporada.",
+            "imagenes": [
+                "recursos/imagenes/editorial/evento_lanzamiento.jpg"
+            ],
+            "alts": [
+                "Cóctel privado de gala en un patio elegantemente iluminado."
+            ],
+            "fecha": "2027-09-10",
+            "estado": "proximo",
+            "prendasIds": []
+        }
+    ],
+    "articulos": [
+        {
+            "id": "ART-001",
+            "tipo": "articulo",
+            "titulo": "Textiles del Futuro: Innovación Sostenible",
+            "descripcion": "Exploración de materiales textiles sostenibles y nuevas alternativas para la alta costura.",
+            "categoria": "Innovación",
+            "imagenes": [
+                "recursos/imagenes/editorial/articulo_textiles.jpg"
+            ],
+            "alts": [
+                "Tejido de lino orgánico color marfil con hilos dorados."
+            ],
+            "fecha": "2026-10-05",
+            "estado": "publicado",
+            "prendasIds": []
+        },
+        {
+            "id": "ART-002",
+            "tipo": "articulo",
+            "titulo": "La Evolución de la Silueta Contemporánea",
+            "descripcion": "Análisis de las transformaciones de las siluetas y los volúmenes en la moda de alta costura.",
+            "categoria": "Tendencias",
+            "imagenes": [
+                "recursos/imagenes/editorial/articulo_tendencias.jpg"
+            ],
+            "alts": [
+                "Modelo con vestido marfil de pliegues arquitectónicos."
+            ],
+            "fecha": "2026-10-12",
+            "estado": "borrador",
+            "prendasIds": [
+                "gala_prenda_03",
+                "novia_prenda_02"
+            ]
+        },
+        {
+            "id": "ART-003",
+            "tipo": "articulo",
+            "titulo": "La Anatomía del Ajuste Perfecto",
+            "descripcion": "Importancia del patronaje, las medidas y las pruebas personalizadas para conseguir prendas perfectamente ajustadas.",
+            "categoria": "AsesorEstilismo",
+            "imagenes": [
+                "recursos/imagenes/editorial/articulo_ajuste.jpg"
+            ],
+            "alts": [
+                "Sastre ajustando la estructura de una prenda sobre un maniquí."
+            ],
+            "fecha": "2026-10-19",
+            "estado": "borrador",
+            "prendasIds": []
+        },
+        {
+            "id": "ART-004",
+            "tipo": "articulo",
+            "titulo": "El Legado de la Aguja: Historia de la Casa",
+            "descripcion": "Recorrido por la tradición artesanal y la evolución de la maison a través del tiempo.",
+            "categoria": "Historia",
+            "imagenes": [
+                "recursos/imagenes/editorial/articulo_historia.jpg"
+            ],
+            "alts": [
+                "Libro antiguo abierto con bocetos de vestidos y tijeras doradas."
+            ],
+            "fecha": "2026-10-26",
+            "estado": "borrador",
+            "prendasIds": []
+        },
+        {
+            "id": "ART-005",
+            "tipo": "articulo",
+            "titulo": "Guía Práctica de Estilismo Personalizado",
+            "descripcion": "Recomendaciones para combinar prendas, accesorios y complementos de acuerdo con cada ocasión.",
+            "categoria": "AsesorEstilismo",
+            "imagenes": [
+                "recursos/imagenes/editorial/articulo_estilismo.jpg"
+            ],
+            "alts": [
+                "Composición de prendas y accesorios de estilismo elegante."
+            ],
+            "fecha": "2026-11-02",
+            "estado": "borrador",
+            "prendasIds": []
+        },
+        {
+            "id": "ART-006",
+            "tipo": "articulo",
+            "titulo": "Detrás del Diseño: El Arte del Moodboard",
+            "descripcion": "Proceso creativo de construcción de tableros de inspiración mediante textiles, bocetos y paletas cromáticas.",
+            "categoria": "Innovación",
+            "imagenes": [
+                "recursos/imagenes/editorial/articulo_moodboard.jpg"
+            ],
+            "alts": [
+                "Moodboard con muestras de terciopelo, encaje y bocetos de moda."
+            ],
+            "fecha": "2026-11-09",
+            "estado": "borrador",
+            "prendasIds": []
+        },
+        {
+            "id": "ART-007",
+            "tipo": "articulo",
+            "titulo": "Maestros Artesanos: Guardianes del Oficio",
+            "descripcion": "Reconocimiento al trabajo manual y al conocimiento transmitido entre generaciones de artesanos.",
+            "categoria": "Historia",
+            "imagenes": [
+                "recursos/imagenes/editorial/articulo_artesanos.jpg"
+            ],
+            "alts": [
+                "Artesano trabajando cuidadosamente con encaje blanco en el atelier."
+            ],
+            "fecha": "2026-11-16",
+            "estado": "borrador",
+            "prendasIds": []
+        },
+        {
+            "id": "ART-008",
+            "tipo": "articulo",
+            "titulo": "Filosofía Zero-Waste en el Atelier",
+            "descripcion": "Estrategias para optimizar el aprovechamiento de los textiles y reducir los desperdicios durante el proceso de confección.",
+            "categoria": "Innovación",
+            "imagenes": [
+                "recursos/imagenes/editorial/articulo_sostenible.jpg"
+            ],
+            "alts": [
+                "Patrones distribuidos eficientemente sobre tela de lino crudo."
+            ],
+            "fecha": "2026-11-23",
+            "estado": "borrador",
+            "prendasIds": []
+        }
+    ],
+    "favoritosPorCliente": {
+        "CLI-001": [],
+        "CLI-002": [],
+        "CLI-003": []
+    },
+    "cotizaciones": [],
+    "citas": [],
+    "encargos": []
+}

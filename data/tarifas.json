@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "monedaBase": "MXN",
+    "confeccion": {
+        "basica": 0,
+        "intermedia": 0,
+        "alta": 0
+    },
+    "tejidos": {
+        "seda": 0,
+        "saten": 0,
+        "encaje": 0,
+        "tul": 0
+    },
+    "complementos": {
+        "velo": 0,
+        "guantes": 0,
+        "mangas": 0
+    },
+    "extras": {
+        "ajustePersonalizado": 0,
+        "bordadoEspecial": 0,
+        "aplicaciones": 0
+    }
+}

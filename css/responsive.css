@@ -1,0 +1,363 @@
+/**
+ * @file responsive.css
+ * @description Adaptación editorial fluida para escritorio, tablet y móvil.
+ */
+
+@media (max-width: 1024px) {
+    .header-container-flotante {
+        flex-direction: column;
+        align-items: center;
+        padding: 0.4rem 1rem;
+        gap: 0.5rem;
+    }
+
+    .maison-nav-principal {
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: 0.25rem;
+        justify-content: flex-start;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .header-acciones-portal {
+        align-self: center;
+        margin-top: 0;
+    }
+
+    .maison-main-viewport {
+        padding: 0 1rem 1.5rem;
+    }
+
+    .maison-divisiones-grid,
+    .maison-muestras-grid,
+    .maison-piezas-muestra,
+    .grid-catalogo,
+    .editorial-listado {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .backstage-indicadores {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .maison-hero,
+    .ficha-contenido-principal,
+    .atelier-layout,
+    .salon-reserva-layout,
+    .panel-asesor-layout,
+    .modulos-backstage {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .maison-hero-imagen {
+        max-height: 580px;
+        aspect-ratio: 16 / 10;
+    }
+
+    .maison-hero-portada {
+        height: min(38vh, 350px);
+        min-height: 320px;
+        align-items: flex-end;
+        padding-bottom: 0.35rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .vista-maison .maison-hero {
+        gap: 1.25rem;
+        margin-bottom: 1.25rem;
+        padding: clamp(1rem, 4vw, 2rem);
+    }
+
+    .vista-maison .maison-hero-contenido h1 {
+        max-width: 14ch;
+        margin-bottom: 0.65rem;
+        font-size: clamp(2.5rem, 6vw, 3.5rem);
+    }
+
+    .vista-maison .maison-hero-contenido > p {
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+
+    .vista-maison .maison-hero-acciones {
+        margin-top: 0.85rem;
+    }
+
+    .maison-vista-previa {
+        margin-top: 1rem;
+    }
+
+    .vista-maison .maison-hero {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .vista-maison .maison-hero-imagen {
+        max-height: 280px;
+        aspect-ratio: 2 / 1;
+    }
+
+    .maison-lookbook-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .atelier-boceto,
+    .salon-resumen {
+        position: static;
+    }
+
+    .hero-portada-overlay {
+        background: linear-gradient(180deg, rgba(250, 247, 242, 0.95) 0%, rgba(250, 247, 242, 0.85) 100%);
+    }
+
+    .hero-portada-contenido {
+        gap: 0.3rem;
+        padding-top: 0.35rem;
+        padding-bottom: 0.35rem;
+    }
+
+    .titulo-hero-portada {
+        font-size: 2rem;
+    }
+
+    .subtitulo-hero-portada {
+        font-size: 0.95rem;
+        line-height: 1.3;
+    }
+
+    .innovacion-inspiracion-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .lista-colecciones.asimetrica-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    h2 {
+        font-size: 1.75rem;
+    }
+
+    .hero-contenido h1 {
+        font-size: 2.2rem;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .footer-links {
+        justify-content: center;
+    }
+
+    .maison-main-viewport {
+        padding: 0 1rem 1.25rem;
+    }
+
+    .maison-hero,
+    .maison-divisiones,
+    .maison-destacados,
+    .innovacion-inspiracion {
+        margin-bottom: 3rem;
+    }
+
+    .maison-hero-contenido h1 {
+        font-size: clamp(2.5rem, 11vw, 4rem);
+    }
+
+    .backstage-indicadores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .mimaison-actividad-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .mimaison-etapas {
+        gap: 0.25rem;
+    }
+
+    .mimaison-etapas li {
+        font-size: 0.68rem;
+    }
+
+    .mimaison-etapa-punto {
+        width: 1.75rem;
+        height: 1.75rem;
+    }
+}
+
+@media (max-width: 560px) {
+    html {
+        font-size: 15px;
+    }
+
+    .maison-main-viewport {
+        padding: 0 0.75rem 1rem;
+    }
+
+    .maison-divisiones-grid,
+    .maison-muestras-grid,
+    .maison-piezas-muestra,
+    .grid-catalogo,
+    .editorial-listado,
+    .grid-recomendaciones,
+    .innovacion-inspiracion-grid,
+    .lista-colecciones.asimetrica-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .form-row-cita {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .maison-hero {
+        gap: 1rem;
+    }
+
+    .vista-maison .maison-hero {
+        gap: 0.85rem;
+        margin-bottom: 1rem;
+        padding: 0.85rem;
+    }
+
+    .vista-maison .maison-hero-contenido h1 {
+        max-width: 16ch;
+        font-size: clamp(2rem, 8vw, 2.5rem);
+    }
+
+    .maison-hero-imagen {
+        aspect-ratio: 4 / 3;
+    }
+
+    .vista-maison .maison-hero-imagen {
+        max-height: 140px;
+        aspect-ratio: 2 / 1;
+    }
+
+    .maison-hero-portada {
+        height: min(42vh, 350px);
+        min-height: 340px;
+        margin-bottom: 0.5rem;
+    }
+
+    .hero-portada-contenido {
+        gap: 0.15rem;
+        padding-top: 0.1rem;
+        padding-bottom: 0.1rem;
+    }
+
+    .titulo-hero-portada {
+        font-size: 1.9rem;
+        line-height: 1.05;
+    }
+
+    .subtitulo-hero-portada {
+        font-size: 0.9rem;
+        line-height: 1.3;
+    }
+
+    .hero-portada-acciones button {
+        padding-top: 0.25rem;
+        padding-bottom: 0.25rem;
+    }
+
+    .subtitulo-hero-portada {
+        font-size: 0.95rem;
+        line-height: 1.2;
+    }
+
+    .maison-lookbook-encabezado,
+    .maison-lookbook-controles {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .maison-lookbook-encabezado {
+        gap: 1rem;
+    }
+
+    .maison-lookbook-paginacion {
+        align-self: flex-end;
+    }
+
+    .maison-lookbook-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem 0.65rem;
+    }
+
+    .maison-lookbook-detalle {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.15rem;
+    }
+
+    .hero-portada-contenido {
+        padding: 1rem 1.25rem;
+    }
+
+    .titulo-hero-portada {
+        font-size: 2rem;
+    }
+
+    .hero-portada-acciones {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-portada-acciones button {
+        width: 100%;
+    }
+
+    .catalogo-filtros-rapidos,
+    .catalogo-categorias-rapidas,
+    .editorial-pestanas,
+    .backstage-modulos,
+    .backstage-herramientas,
+    .pestanas-mimaison {
+        justify-content: flex-start;
+    }
+
+    .atelier-acciones {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .atelier-acciones .btn-guardar-cotizacion {
+        grid-column: auto;
+    }
+
+    .mimaison-indicadores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .mimaison-etapas {
+        grid-template-columns: 1fr;
+        justify-items: start;
+    }
+
+    .mimaison-etapas li {
+        grid-template-columns: 2rem 1fr;
+        justify-items: start;
+        align-items: center;
+        text-align: left;
+    }
+
+    .coleccion-hero-panoramico {
+        min-height: 520px;
+        align-items: end;
+    }
+
+    .panoramico-gradient-overlay {
+        background: linear-gradient(0deg, rgba(250, 247, 242, 0.98) 0%, rgba(250, 247, 242, 0.78) 65%, rgba(250, 247, 242, 0.2) 100%);
+    }
+
+    .panoramico-floating-badge {
+        top: 1rem;
+        right: 1rem;
+        bottom: auto;
+    }
+}

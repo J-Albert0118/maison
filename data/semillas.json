@@ -55,7 +55,7 @@
             "division": "Novia",
             "temporada": "Primavera-Verano",
             "anio": 2026,
-            "numeroPrendas": 2,
+            "numeroPrendas": 4,
             "inspiracion": "Arquitectura contemporánea, líneas puras y elegancia minimalista.",
             "descripcion": "Líneas arquitectónicas puras trabajadas en satén duquesa de gran peso, creando pliegues definidos y juegos de luz de alta sofisticación moderna.",
             "imagen": "recursos/imagenes/colecciones/novia_minimalista.jpeg",
@@ -84,7 +84,7 @@
             "numeroPrendas": 1,
             "inspiracion": "Naturaleza, realeza y bordados florales tridimensionales.",
             "descripcion": "Diseños imperiales en satén de seda lavanda, decorados con bordados florales tridimensionales que reinterpretan la tradición con frescura contemporánea.",
-            "imagen": "recursos/imagenes/colecciones/quince_lavanda.jpg",
+            "imagen": "recursos/imagenes/colecciones/quince_lavanda.jpeg",
             "alt": "Falda majestuosa de un vestido de quinceañera en satén color lavanda, adornada con bordados botánicos metalizados en la base dentro de un salón clásico.",
             "activo": true
         },
@@ -97,7 +97,7 @@
             "numeroPrendas": 1,
             "inspiracion": "Jardines encantados y fantasía primaveral.",
             "descripcion": "Colección inspirada en la frescura de los jardines en primavera.",
-            "imagen": "recursos/imagenes/prendas/quince_03_frontal.jpg",
+            "imagen": "recursos/imagenes/prendas/quince_03_frontal.jpeg",
             "alt": "Vestido de quinceañera en tonos verde menta con detalles florales.",
             "activo": true
         },
@@ -110,7 +110,7 @@
             "numeroPrendas": 1,
             "inspiracion": "Elegancia celestial y sofisticación minimalista.",
             "descripcion": "Líneas pulcras en satén azul hielo.",
-            "imagen": "recursos/imagenes/prendas/quince_04_frontal.jpg",
+            "imagen": "recursos/imagenes/prendas/quince_04_frontal.jpeg",
             "alt": "Vestido de quinceañera en satén azul hielo estructurado.",
             "activo": true
         },
@@ -123,7 +123,7 @@
             "numeroPrendas": 1,
             "inspiracion": "Lujo imperial y glamour dorado.",
             "descripcion": "Propuestas majestuosas en tonos champaña y oro.",
-            "imagen": "recursos/imagenes/prendas/quince_05_frontal.jpg",
+            "imagen": "recursos/imagenes/prendas/quince_05_frontal.jpeg",
             "alt": "Vestido de quinceañera en tono champaña con corsé bordado.",
             "activo": true
         },
@@ -136,7 +136,7 @@
             "numeroPrendas": 1,
             "inspiracion": "Pasión, elegancia y fuerza de carácter.",
             "descripcion": "Diseños imponentes en tafetán satinado rojo rubí.",
-            "imagen": "recursos/imagenes/prendas/quince_06_frontal.jpg",
+            "imagen": "recursos/imagenes/prendas/quince_06_frontal.jpeg",
             "alt": "Vestido de quinceañera en tafetán rojo rubí.",
             "activo": true
         },
@@ -149,7 +149,7 @@
             "numeroPrendas": 1,
             "inspiracion": "Romanticismo, movimiento y dulzura primaveral.",
             "descripcion": "Faldas con cascadas de volantes asimétricos de organza.",
-            "imagen": "recursos/imagenes/prendas/quince_07_frontal.jpg",
+            "imagen": "recursos/imagenes/prendas/quince_07_frontal.jpeg",
             "alt": "Vestido de quinceañera en tono durazno suave.",
             "activo": true
         },
@@ -162,7 +162,7 @@
             "numeroPrendas": 1,
             "inspiracion": "Misterio de la noche y elegancia estelar.",
             "descripcion": "Bordados a mano con hilos metalizados dorados.",
-            "imagen": "recursos/imagenes/prendas/quince_08_frontal.jpg",
+            "imagen": "recursos/imagenes/prendas/quince_08_frontal.jpeg",
             "alt": "Vestido de quinceañera en satén azul noche con bordados dorados.",
             "activo": true
         },
@@ -175,7 +175,7 @@
             "numeroPrendas": 1,
             "inspiracion": "Tradición, pureza y elegancia atemporal.",
             "descripcion": "Corpiños de encaje blanco y faldas amplias de tul.",
-            "imagen": "recursos/imagenes/prendas/quince_09_frontal.jpg",
+            "imagen": "recursos/imagenes/prendas/quince_09_frontal.jpeg",
             "alt": "Vestido de quinceañera blanco clásico.",
             "activo": true
         },
@@ -233,10 +233,10 @@
             "material": "Terciopelo premium",
             "color": "Verde esmeralda y dorado",
             "silueta": "Columna",
-            "precioBase": 0,
+            "precioBase": 68000,
             "imagenes": [
-                "recursos/imagenes/prendas/gala_01_frontal.jpg",
-                "recursos/imagenes/prendas/gala_01_espalda.jpg"
+                "recursos/imagenes/prendas/gala_01_frontal.jpeg",
+                "recursos/imagenes/prendas/gala_01_espalda.jpeg"
             ],
             "alts": [
                 "Vestido de gala asimétrico de terciopelo verde con bordado floral dorado en el hombro, mostrado de frente sobre un maniquí.",
@@ -263,10 +263,10 @@
             "material": "Tweed premium con filamentos dorados",
             "color": "Crema, arena y dorado",
             "silueta": "Entallada",
-            "precioBase": 0,
+            "precioBase": 32500,
             "imagenes": [
-                "recursos/imagenes/prendas/gala_02_frontal.jpg",
-                "recursos/imagenes/prendas/gala_02_espalda.jpg"
+                "recursos/imagenes/prendas/gala_02_frontal.jpeg",
+                "recursos/imagenes/prendas/gala_02_espalda.jpeg"
             ],
             "alts": [
                 "Conjunto de alta costura de dos piezas en tweed color crema con hilos metálicos dorados, visto de frente.",
@@ -293,10 +293,10 @@
             "material": "Satén",
             "color": "Azul marino y bronce",
             "silueta": "Estructurada con falda geométrica",
-            "precioBase": 0,
+            "precioBase": 29000,
             "imagenes": [
-                "recursos/imagenes/prendas/gala_03_frontal.jpg",
-                "recursos/imagenes/prendas/gala_03_espalda.jpg"
+                "recursos/imagenes/prendas/gala_03_frontal.jpeg",
+                "recursos/imagenes/prendas/gala_03_espalda.jpeg"
             ],
             "alts": [
                 "Vestido corto palabra de honor en satén azul marino con un fajín bronce y drapeado geométrico frontal.",
@@ -323,10 +323,10 @@
             "material": "Satén duquesa",
             "color": "Rojo rubí",
             "silueta": "Princesa",
-            "precioBase": 0,
+            "precioBase": 55000,
             "imagenes": [
-                "recursos/imagenes/prendas/gala_04_frontal.jpg",
-                "recursos/imagenes/prendas/gala_04_espalda.jpg"
+                "recursos/imagenes/prendas/gala_04_frontal.jpeg",
+                "recursos/imagenes/prendas/gala_04_espalda.jpeg"
             ],
             "alts": [
                 "Vestido de fiesta largo en satén rojo rubí brillante con drapeado manual en la cintura.",
@@ -353,10 +353,10 @@
             "material": "Satén de seda y encaje Chantilly",
             "color": "Gris carbón y negro",
             "silueta": "Lencera fluida",
-            "precioBase": 0,
+            "precioBase": 42000,
             "imagenes": [
-                "recursos/imagenes/prendas/gala_05_frontal.jpg",
-                "recursos/imagenes/prendas/gala_05_espalda.jpg"
+                "recursos/imagenes/prendas/gala_05_frontal.jpeg",
+                "recursos/imagenes/prendas/gala_05_espalda.jpeg"
             ],
             "alts": [
                 "Vestido lencero de seda gris carbón con escote frontal de encaje negro.",
@@ -383,10 +383,10 @@
             "material": "Organza y lana fina",
             "color": "Blanco roto y negro",
             "silueta": "Entallada y recta",
-            "precioBase": 0,
+            "precioBase": 28000,
             "imagenes": [
-                "recursos/imagenes/prendas/gala_06_frontal.jpg",
-                "recursos/imagenes/prendas/gala_06_espalda.jpg"
+                "recursos/imagenes/prendas/gala_06_frontal.jpeg",
+                "recursos/imagenes/prendas/gala_06_espalda.jpeg"
             ],
             "alts": [
                 "Blusa elegante de organza blanca con plisado vertical y pantalón negro de sastrería.",
@@ -413,10 +413,10 @@
             "material": "Brocado metálico",
             "color": "Bronce y oro viejo",
             "silueta": "Entallada y estructurada",
-            "precioBase": 0,
+            "precioBase": 82000,
             "imagenes": [
-                "recursos/imagenes/prendas/gala_07_frontal.jpg",
-                "recursos/imagenes/prendas/gala_07_espalda.jpg"
+                "recursos/imagenes/prendas/gala_07_frontal.jpeg",
+                "recursos/imagenes/prendas/gala_07_espalda.jpeg"
             ],
             "alts": [
                 "Abrigo largo entallado de brocado metálico bronce con grabados ornamentales florales y cinturón, fotografiado de frente.",
@@ -443,10 +443,10 @@
             "material": "Tul, pedrería y cristales",
             "color": "Amatista",
             "silueta": "Línea A",
-            "precioBase": 0,
+            "precioBase": 64000,
             "imagenes": [
-                "recursos/imagenes/prendas/gala_08_frontal.jpg",
-                "recursos/imagenes/prendas/gala_08_espalda.jpg"
+                "recursos/imagenes/prendas/gala_08_frontal.jpeg",
+                "recursos/imagenes/prendas/gala_08_espalda.jpeg"
             ],
             "alts": [
                 "Vestido de gala morado amatista de tul con falda vaporosa y corpiño bordado con pedrería, vista frontal.",
@@ -473,7 +473,7 @@
             "material": "Encaje francés y tul",
             "color": "Marfil",
             "silueta": "Línea A",
-            "precioBase": 0,
+            "precioBase": 98000,
             "imagenes": [
                 "recursos/imagenes/prendas/novia_01_frontal.jpg",
                 "recursos/imagenes/prendas/novia_01_espalda.jpg"
@@ -503,7 +503,7 @@
             "material": "Satén duquesa",
             "color": "Marfil",
             "silueta": "Princesa",
-            "precioBase": 0,
+            "precioBase": 135000,
             "imagenes": [
                 "recursos/imagenes/prendas/novia_02_frontal.jpg",
                 "recursos/imagenes/prendas/novia_02_espalda.jpg"
@@ -533,7 +533,7 @@
             "material": "Chifón plisado",
             "color": "Marfil",
             "silueta": "Evasé",
-            "precioBase": 0,
+            "precioBase": 68000,
             "imagenes": [
                 "recursos/imagenes/prendas/novia_03_frontal.jpg",
                 "recursos/imagenes/prendas/novia_03_espalda.jpg"
@@ -563,7 +563,7 @@
             "material": "Tul, pedrería y cristales",
             "color": "Marfil, plata y cristal",
             "silueta": "Sirena",
-            "precioBase": 0,
+            "precioBase": 142000,
             "imagenes": [
                 "recursos/imagenes/prendas/novia_04_frontal.jpg",
                 "recursos/imagenes/prendas/novia_04_espalda.jpg"
@@ -593,7 +593,7 @@
             "material": "Crepé de seda",
             "color": "Marfil",
             "silueta": "Recta",
-            "precioBase": 0,
+            "precioBase": 74000,
             "imagenes": [
                 "recursos/imagenes/prendas/novia_05_frontal.jpg",
                 "recursos/imagenes/prendas/novia_05_espalda.jpg"
@@ -611,6 +611,68 @@
             }
         },
         {
+            "id": "novia_prenda_07",
+            "temporada": "Primavera-Verano",
+            "tipo": "Novia",
+            "nombre": "Vestido Geométrico Satén Marfil",
+            "division": "Novia",
+            "categoria": "Vestido de novia",
+            "coleccionId": "coleccion_novia_02",
+            "descripcion": "Pieza de alta costura inspirada en la arquitectura contemporánea. Confeccionado en satén duquesa de gran peso con líneas geométricas limpias, escote barco asimétrico y una falda estructurada con cauda fluida.",
+            "inspiracion": "Arquitectura contemporánea, líneas puras y elegancia minimalista.",
+            "material": "Satén duquesa premium",
+            "color": "Marfil",
+            "silueta": "Estructurada",
+            "precioBase": 88000,
+            "imagenes": [
+                "recursos/imagenes/prendas/novia_07_frontal.jpg",
+                "recursos/imagenes/prendas/novia_07_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido nupcial de satén duquesa con escote barco asimétrico y líneas geométricas, vista frontal.",
+                "Vista posterior del vestido minimalista con cauda fluida y acabados impecables."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "tipoCola": "Cauda fluida",
+                "escote": "Escote barco asimétrico",
+                "estiloNovia": "Minimalista contemporáneo"
+            }
+        },
+        {
+            "id": "novia_prenda_08",
+            "temporada": "Primavera-Verano",
+            "tipo": "Novia",
+            "nombre": "Vestido Monolítico Crepé Minimal",
+            "division": "Novia",
+            "categoria": "Vestido de novia",
+            "coleccionId": "coleccion_novia_02",
+            "descripcion": "Diseño monolítico en crepé de seda pesado con tirantes anchos y un profundo escote cuadrado al frente. Su silueta recta y depurada realza la elegancia natural con una ligera cauda de corte limpio.",
+            "inspiracion": "Arquitectura contemporánea, líneas puras y elegancia minimalista.",
+            "material": "Crepé de seda pesado",
+            "color": "Marfil",
+            "silueta": "Recta minimalista",
+            "precioBase": 92000,
+            "imagenes": [
+                "recursos/imagenes/prendas/novia_08_frontal.jpg",
+                "recursos/imagenes/prendas/novia_08_espalda.jpg"
+            ],
+            "alts": [
+                "Vestido de novia en crepé de seda con escote cuadrado y tirantes anchos, vista frontal.",
+                "Vista posterior del vestido minimalista con silueta recta y ligera cauda limpia."
+            ],
+            "disponibilidad": "Disponible",
+            "activo": true,
+            "complementosPermitidos": [],
+            "especifico": {
+                "tipoCola": "Cauda ligera",
+                "escote": "Escote cuadrado",
+                "estiloNovia": "Minimalista arquitectónico"
+            }
+        },
+        {
             "id": "novia_prenda_06",
             "temporada": "Primavera-Verano",
             "tipo": "Novia",
@@ -623,7 +685,7 @@
             "material": "Tul sedoso, cristales y microperlas",
             "color": "Marfil",
             "silueta": "Línea A",
-            "precioBase": 0,
+            "precioBase": 112000,
             "imagenes": [
                 "recursos/imagenes/prendas/novia_06_frontal.jpg",
                 "recursos/imagenes/prendas/novia_06_espalda.jpg"
@@ -653,10 +715,10 @@
             "material": "Tul premium, pedrería y satén",
             "color": "Rosa empolvado y plata",
             "silueta": "Princesa",
-            "precioBase": 0,
+            "precioBase": 54000,
             "imagenes": [
-                "recursos/imagenes/prendas/quince_01_frontal.jpg",
-                "recursos/imagenes/prendas/quince_01_espalda.jpg"
+                "recursos/imagenes/prendas/quince_01_frontal.jpeg",
+                "recursos/imagenes/prendas/quince_01_espalda.jpeg"
             ],
             "alts": [
                 "Vestido de quinceañera estilo princesa en tul rosa empolvado, mostrando el corsé bordado al frente.",
@@ -683,10 +745,10 @@
             "material": "Satén y bordados metálicos",
             "color": "Lavanda y plata",
             "silueta": "Princesa",
-            "precioBase": 0,
+            "precioBase": 48000,
             "imagenes": [
-                "recursos/imagenes/prendas/quince_02_frontal.jpg",
-                "recursos/imagenes/prendas/quince_02_espalda.jpg"
+                "recursos/imagenes/prendas/quince_02_frontal.jpeg",
+                "recursos/imagenes/prendas/quince_02_espalda.jpeg"
             ],
             "alts": [
                 "Vestido de quinceañera en satén lavanda con bordados florales plateados, vista frontal.",
@@ -713,10 +775,10 @@
         "material": "Tul premium y aplicaciones florales 3D",
         "color": "Verde menta pastel",
         "silueta": "Evasé",
-        "precioBase": 0,
+        "precioBase": 62000,
         "imagenes": [
-            "recursos/imagenes/prendas/quince_03_frontal.jpg",
-            "recursos/imagenes/prendas/quince_03_espalda.jpg"
+            "recursos/imagenes/prendas/quince_03_frontal.jpeg",
+            "recursos/imagenes/prendas/quince_03_espalda.jpeg"
         ],
         "alts": [
             "Vestido de quinceañera color verde menta con flores tridimensionales aplicadas en tirantes y corpiño, vista frontal.",
@@ -743,10 +805,10 @@
         "material": "Satén de alta calidad",
         "color": "Azul hielo",
         "silueta": "Princesa",
-        "precioBase": 0,
+        "precioBase": 42000,
         "imagenes": [
-            "recursos/imagenes/prendas/quince_04_frontal.jpg",
-            "recursos/imagenes/prendas/quince_04_espalda.jpg"
+            "recursos/imagenes/prendas/quince_04_frontal.jpeg",
+            "recursos/imagenes/prendas/quince_04_espalda.jpeg"
         ],
         "alts": [
             "Vestido de satén azul claro con corpiño liso y falda de pliegues anchos, vista frontal.",
@@ -773,10 +835,10 @@
         "material": "Tul premium, encaje metalizado y pedrería",
         "color": "Champaña y oro",
         "silueta": "Princesa",
-        "precioBase": 0,
+        "precioBase": 71000,
         "imagenes": [
-            "recursos/imagenes/prendas/quince_05_frontal.jpg",
-            "recursos/imagenes/prendas/quince_05_espalda.jpg"
+            "recursos/imagenes/prendas/quince_05_frontal.jpeg",
+            "recursos/imagenes/prendas/quince_05_espalda.jpeg"
         ],
         "alts": [
             "Vestido de fiesta color champaña con corpiño de pedrería dorada resplandeciente, vista frontal.",
@@ -803,10 +865,10 @@
         "material": "Tafetán satinado",
         "color": "Rojo rubí",
         "silueta": "Princesa",
-        "precioBase": 0,
+        "precioBase": 38000,
         "imagenes": [
-            "recursos/imagenes/prendas/quince_06_frontal.jpg",
-            "recursos/imagenes/prendas/quince_06_espalda.jpg"
+            "recursos/imagenes/prendas/quince_06_frontal.jpeg",
+            "recursos/imagenes/prendas/quince_06_espalda.jpeg"
         ],
         "alts": [
             "Vestido de quinceañera rojo rubí liso y brillante con escote palabra de honor, vista frontal.",
@@ -833,10 +895,10 @@
         "material": "Organza, tul y satén",
         "color": "Durazno suave",
         "silueta": "Princesa con volantes",
-        "precioBase": 0,
+        "precioBase": 59000,
         "imagenes": [
-            "recursos/imagenes/prendas/quince_07_frontal.jpg",
-            "recursos/imagenes/prendas/quince_07_espalda.jpg"
+            "recursos/imagenes/prendas/quince_07_frontal.jpeg",
+            "recursos/imagenes/prendas/quince_07_espalda.jpeg"
         ],
         "alts": [
             "Vestido color durazno con corpiño drapeado y falda de volantes escalonados de organza, vista frontal.",
@@ -863,7 +925,7 @@
         "material": "Satén y bordados con hilos metalizados",
         "color": "Azul marino y oro",
         "silueta": "Princesa",
-        "precioBase": 0,
+        "precioBase": 66000,
         "imagenes": [
             "recursos/imagenes/prendas/quince_08_frontal.jpeg",
             "recursos/imagenes/prendas/quince_08_espalda.jpeg"
@@ -893,7 +955,7 @@
         "material": "Encaje, tul premium y pedrería",
         "color": "Blanco",
         "silueta": "Princesa",
-        "precioBase": 0,
+        "precioBase": 45000,
         "imagenes": [
             "recursos/imagenes/prendas/quince_09_frontal.jpeg",
             "recursos/imagenes/prendas/quince_09_espalda.jpeg"
@@ -923,10 +985,10 @@
         "material": "Satén duquesa",
         "color": "Orquídea y malva",
         "silueta": "Princesa estructurada",
-        "precioBase": 0,
+        "precioBase": 51000,
         "imagenes": [
-            "recursos/imagenes/prendas/quince_10_frontal.jpeg",
-            "recursos/imagenes/prendas/quince_10_espalda.jpeg"
+            "recursos/imagenes/prendas/quince_10_frontal.jpg",
+            "recursos/imagenes/prendas/quince_10_espalda.jpg"
         ],
         "alts": [
             "Vestido color orquídea con escote de hombros caídos y drapeado estructurado, vista frontal.",
@@ -953,10 +1015,10 @@
         "material": "Tul premium y aplicaciones florales 3D",
         "color": "Amarillo pastel, rosa y lila",
         "silueta": "Princesa",
-        "precioBase": 0,
+        "precioBase": 57000,
         "imagenes": [
-            "recursos/imagenes/prendas/quince_11_frontal.jpeg",
-            "recursos/imagenes/prendas/quince_11_espalda.jpeg"
+            "recursos/imagenes/prendas/quince_11_frontal.jpg",
+            "recursos/imagenes/prendas/quince_11_espalda.jpg"
         ],
         "alts": [
             "Vestido de tul amarillo suave cubierto de pequeñas flores 3D en tonos pastel, vista frontal.",
@@ -983,10 +1045,10 @@
         "material": "Brocado pesado con hilos de oro",
         "color": "Verde esmeralda y oro",
         "silueta": "Princesa estructurada",
-        "precioBase": 0,
+        "precioBase": 72000,
         "imagenes": [
-            "recursos/imagenes/prendas/quince_12_frontal.jpeg",
-            "recursos/imagenes/prendas/quince_12_espalda.jpeg"
+            "recursos/imagenes/prendas/quince_12_frontal.jpg",
+            "recursos/imagenes/prendas/quince_12_espalda.jpg"
         ],
         "alts": [
             "Vestido de gala de brocado verde esmeralda y oro con cuello halter y patrones damascos, vista frontal.",

@@ -130,8 +130,8 @@ export class VistaMaison {
         this.#paginaActual = Math.min(this.#paginaActual, paginas - 1);
         const inicio = this.#paginaActual * TARJETAS_POR_PAGINA;
         const visibles = prendas.length
-            ? Array.from({ length: TARJETAS_POR_PAGINA }, (_, indice) =>
-                prendas[(inicio + indice) % prendas.length])
+            ? Array.from({ length: Math.min(TARJETAS_POR_PAGINA, prendas.length - inicio) }, (_, indice) =>
+                prendas[inicio + indice])
             : [];
 
         grid.innerHTML = visibles.map((prenda, indice) => {
@@ -161,7 +161,9 @@ export class VistaMaison {
         });
         const contador = this.#contenedor.querySelector('.maison-lookbook-contador');
         if (contador) {
-            contador.textContent = `${String(inicio + 1).padStart(2, '0')} — ${String(inicio + TARJETAS_POR_PAGINA).padStart(2, '0')}`;
+            contador.textContent = prendas.length === 0
+                ? '00 — 00'
+                : `${String(inicio + 1).padStart(2, '0')} — ${String(inicio + visibles.length).padStart(2, '0')}`;
         }
         this.#contenedor.querySelectorAll('[data-pagina]').forEach(button => {
             button.disabled = Number(button.dataset.pagina) < 0

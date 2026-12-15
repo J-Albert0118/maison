@@ -63,6 +63,9 @@ export class VistaCatalogo {
             if (!button || !this.#contenedor.contains(button)) return;
             const { filtroRapido, valor } = button.dataset;
             this.#filtrosActuales[filtroRapido] = valor;
+            if (filtroRapido === 'division' && !valor) {
+                this.#filtrosActuales.coleccionId = '';
+            }
             this.#actualizarFiltrosRapidos();
             this.renderizarGridPrendas();
         });

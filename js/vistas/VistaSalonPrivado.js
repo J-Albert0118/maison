@@ -264,7 +264,7 @@ export class VistaSalonPrivado {
         const cliente = this.#casaDeModas?.obtenerCliente(cita.clienteId);
         contenedorResultado.innerHTML = `
             <div class="resumen-exito-cita">
-                <h3>✨ ¡Cita Solicitada con Éxito!</h3>
+                <h3>Cita Solicitada con Éxito</h3>
                 <p>Estimado/a <strong>${cliente?.nombre || 'Cliente'}</strong>, su cita ha sido agendada para el <strong>${cita.fecha}</strong> a las <strong>${cita.hora}</strong>.</p>
                 <p>Nuestro equipo de Concierge se pondrá en contacto en <strong>${cliente?.correo || ''}</strong> o al <strong>${cliente?.telefono || ''}</strong>.</p>
                 <button type="button" class="btn-nueva-cita">Agendar otra cita</button>

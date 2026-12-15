@@ -90,9 +90,9 @@ export class VistaFichaPrenda {
                 </div>
                 <p class="descripcion-prenda">${this.#prendaActual.descripcion}</p>
                 <div class="acciones-ficha">
-                    <button type="button" class="btn-favorito" aria-pressed="${esFavorita}">${esFavorita ? '❤️ En Favoritos' : '🤍 Añadir a Favoritos'}</button>
-                    <button type="button" class="btn-configurador">✨ Personalizar en Atelier</button>
-                    <button type="button" class="btn-cita">📅 Agendar Cita Privada</button>
+                    <button type="button" class="btn-favorito" aria-pressed="${esFavorita}">${esFavorita ? 'En Favoritos' : 'Añadir a Favoritos'}</button>
+                    <button type="button" class="btn-configurador">Personalizar en Atelier</button>
+                    <button type="button" class="btn-cita">Agendar Cita Privada</button>
                 </div>
             </div>
         `;
@@ -162,7 +162,7 @@ export class VistaFichaPrenda {
         const esFav = favs.includes(this.#prendaActual.id);
         const btnFav = this.#contenedor.querySelector('.btn-favorito');
         if (btnFav) {
-            btnFav.textContent = esFav ? '❤️ En Favoritos' : '🤍 Añadir a Favoritos';
+            btnFav.textContent = esFav ? 'En Favoritos' : 'Añadir a Favoritos';
             btnFav.setAttribute('aria-pressed', String(esFav));
         }
     }

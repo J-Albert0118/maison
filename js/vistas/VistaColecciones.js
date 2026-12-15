@@ -44,7 +44,7 @@ export class VistaColecciones {
             <!-- ESCENARIO PANORÁMICO PROTAGONISTA -->
             <section class="coleccion-hero-panoramico">
                 <div class="panoramico-bg-wrapper">
-                    <img src="${coleccionProtagonista.imagen || IMAGEN_FALLBACK_DARK}" alt="${coleccionProtagonista.nombre}" class="panoramico-imagen-fondo" onerror="this.onerror=null;this.src='${IMAGEN_FALLBACK_DARK}'" />
+                    <img src="recursos/imagenes/ImgPortada2.jpg" alt="${coleccionProtagonista.nombre}" class="panoramico-imagen-fondo" onerror="this.onerror=null;this.src='${IMAGEN_FALLBACK_DARK}'" />
                     <div class="panoramico-gradient-overlay"></div>
                 </div>
                 <div class="panoramico-content">

@@ -1,4 +1,4 @@
-import { IMAGEN_FALLBACK_DARK } from '../componentes/ImagenFallback.js';
+import { IMAGEN_FALLBACK_DARK, corregirRutaImagen } from '../componentes/ImagenFallback.js';
 
 const FILTROS_LOOKBOOK = [
     { id: 'todos', etiqueta: 'TODOS' },

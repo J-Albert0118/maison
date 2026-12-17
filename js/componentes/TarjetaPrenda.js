@@ -1,4 +1,4 @@
-import { IMAGEN_FALLBACK_DARK } from './ImagenFallback.js';
+import { IMAGEN_FALLBACK_DARK, corregirRutaImagen } from './ImagenFallback.js';
 
 /**
  * @file TarjetaPrenda.js
@@ -17,7 +17,8 @@ export class TarjetaPrenda {
     }
 
     render() {
-        const imagen = this.#prenda.imagenes?.[0] || IMAGEN_FALLBACK_DARK;
+        const imagenCruda = this.#prenda.imagenes?.[0] || IMAGEN_FALLBACK_DARK;
+        const imagen = corregirRutaImagen(imagenCruda);
         const precio = Number(this.#prenda.precioBase || 0).toLocaleString('es-MX');
 
         this.#elemento.innerHTML = `
@@ -49,3 +50,4 @@ export class TarjetaPrenda {
         this.#elemento.remove();
     }
 }
+

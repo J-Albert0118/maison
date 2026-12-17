@@ -13,11 +13,93 @@ export class StorageService {
         this.#versionActual = version;
     }
 
+    #corregirRutasObjeto(datos) {
+        if (!datos || typeof datos !== 'object') return datos;
+        
+        // Corregir imágenes en prendas
+        if (Array.isArray(datos.prendas)) {
+            datos.prendas = datos.prendas.map(prenda => {
+                if (prenda && Array.isArray(prenda.imagenes)) {
+                    prenda.imagenes = prenda.imagenes.map(img => {
+                        if (typeof img === 'string') {
+                            const limpio = img.trim();
+                            if (limpio.startsWith('recursos/') && !limpio.startsWith('../recursos/')) {
+                                return `../${limpio}`;
+                            }
+                            if (limpio.startsWith('./recursos/') && !limpio.startsWith('../recursos/')) {
+                                return `../${limpio.slice(2)}`;
+                            }
+                        }
+                        return img;
+                    });
+                }
+                return prenda;
+            });
+        }
+
+        // Corregir imagen en colecciones
+        if (Array.isArray(datos.colecciones)) {
+            datos.colecciones = datos.colecciones.map(col => {
+                if (col && typeof col.imagen === 'string') {
+                    const limpio = col.imagen.trim();
+                    if (limpio.startsWith('recursos/') && !limpio.startsWith('../recursos/')) {
+                        col.imagen = `../${limpio}`;
+                    } else if (limpio.startsWith('./recursos/') && !limpio.startsWith('../recursos/')) {
+                        col.imagen = `../${limpio.slice(2)}`;
+                    }
+                }
+                return col;
+            });
+        }
+
+        // Corregir imágenes en contenido editorial
+        const editorialKeys = ['contenidoEditorial', 'tecnicas', 'eventos', 'articulos'];
+        for (const key of editorialKeys) {
+            if (Array.isArray(datos[key])) {
+                datos[key] = datos[key].map(item => {
+                    if (item) {
+                        if (Array.isArray(item.imagenes)) {
+                            item.imagenes = item.imagenes.map(img => {
+                                if (typeof img === 'string') {
+                                    const limpio = img.trim();
+                                    if (limpio.startsWith('recursos/') && !limpio.startsWith('../recursos/')) {
+                                        return `../${limpio}`;
+                                    }
+                                    if (limpio.startsWith('./recursos/') && !limpio.startsWith('../recursos/')) {
+                                        return `../${limpio.slice(2)}`;
+                                    }
+                                }
+                                return img;
+                            });
+                        }
+                        if (typeof item.imagen === 'string') {
+                            const limpio = item.imagen.trim();
+                            if (limpio.startsWith('recursos/') && !limpio.startsWith('../recursos/')) {
+                                item.imagen = `../${limpio}`;
+                            } else if (limpio.startsWith('./recursos/') && !limpio.startsWith('../recursos/')) {
+                                item.imagen = `../${limpio.slice(2)}`;
+                            }
+                        }
+                    }
+                    return item;
+                });
+            }
+        }
+
+        return datos;
+    }
+
     leer() {
         try {
             const data = localStorage.getItem(this.#claveDatos);
             if (!data) return null;
-            return JSON.parse(data);
+            const parsed = JSON.parse(data);
+            const corregido = this.#corregirRutasObjeto(parsed);
+            // Si hubo correcciones, actualizar localStorage automáticamente
+            if (JSON.stringify(parsed) !== JSON.stringify(corregido)) {
+                localStorage.setItem(this.#claveDatos, JSON.stringify(corregido));
+            }
+            return corregido;
         } catch (error) {
             console.error('Error de lectura o JSON corrupto en StorageService:', error);
             return null;
@@ -94,7 +176,7 @@ export class StorageService {
 
     async restablecerSemillas() {
         try {
-            const response = await fetch('./data/semillas.json');
+            const response = await fetch('../data/semillas.json');
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             const semillas = await response.json();
             if (!this.guardar(semillas)) throw new Error('No se pudieron guardar las semillas.');

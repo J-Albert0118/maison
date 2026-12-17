@@ -1,6 +1,6 @@
 import { PanelFiltros } from '../componentes/PanelFiltros.js';
 import { IndicadorEstado } from '../componentes/IndicadorEstado.js';
-import { IMAGEN_FALLBACK_DARK } from '../componentes/ImagenFallback.js';
+import { IMAGEN_FALLBACK_DARK, corregirRutaImagen } from '../componentes/ImagenFallback.js';
 
 /**
  * @file VistaColecciones.js
@@ -44,7 +44,7 @@ export class VistaColecciones {
             <!-- ESCENARIO PANORÁMICO PROTAGONISTA -->
             <section class="coleccion-hero-panoramico">
                 <div class="panoramico-bg-wrapper">
-                    <img src="recursos/imagenes/ImgPortada2.jpg" alt="${coleccionProtagonista.nombre}" class="panoramico-imagen-fondo" onerror="this.onerror=null;this.src='${IMAGEN_FALLBACK_DARK}'" />
+                    <img src="${corregirRutaImagen(coleccionProtagonista.imagen || 'recursos/imagenes/ImgPortada2.jpg')}" alt="${coleccionProtagonista.nombre}" class="panoramico-imagen-fondo" onerror="this.onerror=null;this.src='${IMAGEN_FALLBACK_DARK}'" />
                     <div class="panoramico-gradient-overlay"></div>
                 </div>
                 <div class="panoramico-content">
@@ -153,7 +153,7 @@ export class VistaColecciones {
 
             card.innerHTML = `
                 <div class="tarjeta-imagen-wrapper marco-couture">
-                    <img src="${col.imagen || IMAGEN_FALLBACK_DARK}" alt="${col.nombre}" loading="lazy" onerror="this.onerror=null;this.src='${IMAGEN_FALLBACK_DARK}'" />
+                    <img src="${corregirRutaImagen(col.imagen || IMAGEN_FALLBACK_DARK)}" alt="${col.nombre}" loading="lazy" onerror="this.onerror=null;this.src='${IMAGEN_FALLBACK_DARK}'" />
                     <div class="tarjeta-numeracion-flotante">${numStr}</div>
                 </div>
                 <div class="tarjeta-contenido-panel">

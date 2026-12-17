@@ -161,7 +161,7 @@ export class VistaEditorial {
 
         this.#cargandoSemillas = true;
         try {
-            const respuesta = await fetch('./data/semillas.json');
+            const respuesta = await fetch('../data/semillas.json');
             if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
             const semillas = await respuesta.json();
             this.#contenidoSemillas = [

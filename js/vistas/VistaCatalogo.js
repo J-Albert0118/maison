@@ -135,7 +135,7 @@ export class VistaCatalogo {
         if (this.#cargaSemillasEnCurso || !this.#casaDeModas) return;
         this.#cargaSemillasEnCurso = true;
         try {
-            const respuesta = await fetch('./data/semillas.json');
+            const respuesta = await fetch('../data/semillas.json');
             if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
             const semillas = await respuesta.json();
             if (!Array.isArray(semillas.prendas) || semillas.prendas.length === 0) {

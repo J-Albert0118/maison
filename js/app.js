@@ -56,7 +56,7 @@ export class App {
                     && estadoGuardado.contenidoEditorial.some(item => item.tipo === 'articulo' && !item.contenidoCompleto);
                 if (articulosAntiguos) {
                     try {
-                        const respuesta = await fetch('./data/semillas.json');
+                        const respuesta = await fetch('../data/semillas.json');
                         if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
                         const semillas = await respuesta.json();
                         const articulosSemilla = new Map((semillas.articulos || []).map(item => [String(item.id), item]));
@@ -82,7 +82,7 @@ export class App {
             }
         } else {
             try {
-                const respuesta = await fetch('./data/semillas.json');
+                const respuesta = await fetch('../data/semillas.json');
                 if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
                 this.#casaDeModas.cargarEstado(await respuesta.json());
                 if (!this.#storageService.guardar(this.#casaDeModas.exportarEstado())) {

@@ -44,10 +44,16 @@
     --shadow-tarjeta: 0 10px 30px -4px rgba(30, 27, 24, 0.08);
     --shadow-elevada: 0 20px 40px -8px rgba(30, 27, 24, 0.12);
     --transition-suave: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    --transition-lujo: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { font-size: 16px; scroll-behavior: smooth; overflow-x: hidden; }
+@keyframes fadeInMaison {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
 body.maison-app-body {
     background-color: var(--bg-marfil);
     color: var(--text-principal);
@@ -57,6 +63,7 @@ body.maison-app-body {
     display: flex;
     flex-direction: column;
     overflow-x: hidden;
+    animation: fadeInMaison 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 .skip-link {

@@ -82,12 +82,32 @@
     text-transform: uppercase;
     white-space: nowrap;
     flex-shrink: 0;
+    position: relative;
 }
 
-.maison-nav-principal .nav-link:hover {
+.maison-nav-principal .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0.1rem;
+    left: 0.5rem;
+    right: 0.5rem;
+    height: 1px;
+    background-color: var(--accent-dorado);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.maison-nav-principal .nav-link:hover,
+.maison-nav-principal .nav-link.activo {
     background-color: rgba(30, 27, 24, 0.06);
     color: var(--text-principal);
     transform: none;
+}
+
+.maison-nav-principal .nav-link:hover::after,
+.maison-nav-principal .nav-link.activo::after {
+    transform: scaleX(1);
 }
 
 .header-acciones-portal {
@@ -123,8 +143,23 @@
     padding: 0 2rem 2rem;
 }
 
+@keyframes entradaEditorial {
+    0% {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 .contenedor-vistas-spa {
     width: 100%;
+}
+
+.contenedor-vistas-spa > * {
+    animation: entradaEditorial 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 /* Hero & Lookbook Grids (Vista Maison / Colecciones) */
@@ -184,15 +219,15 @@
     border-radius: var(--radius-md);
     overflow: hidden;
     box-shadow: var(--shadow-suave);
-    transition: var(--transition-suave);
+    transition: var(--transition-lujo);
     display: flex;
     flex-direction: column;
 }
 
 .tarjeta-prenda:hover {
-    transform: translateY(-4px);
+    transform: translateY(-6px);
     box-shadow: var(--shadow-elevada);
-    border-color: var(--border-medio);
+    border-color: var(--accent-dorado);
 }
 
 .tarjeta-imagen-wrapper {
@@ -206,11 +241,11 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .tarjeta-prenda:hover .tarjeta-imagen-wrapper img {
-    transform: scale(1.03);
+    transform: scale(1.05);
 }
 
 .tarjeta-info {
@@ -250,10 +285,51 @@
 
 /* Footer Global */
 .maison-footer-global {
+    position: relative;
     background-color: var(--bg-blanco-roto);
     border-top: 1px solid var(--border-sutil);
     padding: 2rem 0;
     margin-top: auto;
+}
+
+/* Botón de Audio Ambiental Atelier (Esquina Inferior Izquierda) */
+.btn-audio-atelier {
+    position: fixed;
+    bottom: 1.5rem;
+    left: 1.5rem;
+    z-index: 40;
+    background: rgba(250, 247, 242, 0.85);
+    border: 1px solid var(--accent-dorado);
+    color: var(--text-principal);
+    padding: 0.55rem 1.1rem;
+    font-family: var(--font-sans);
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    box-shadow: var(--shadow-suave);
+    transition: all 0.35s ease;
+}
+
+.btn-audio-atelier:hover {
+    background-color: rgba(168, 138, 90, 0.15);
+    border-color: var(--accent-dorado);
+    color: var(--text-principal);
+    transform: translateY(-2px);
+}
+
+.btn-audio-atelier.activo {
+    background-color: rgba(168, 138, 90, 0.22);
+    border-color: var(--accent-dorado);
+    color: var(--text-principal);
+    box-shadow: 0 0 15px rgba(168, 138, 90, 0.2);
+}
+
+/* Espaciado de seguridad en Atelier para que el botón fijo no cubra elementos como "Capa de tul" */
+.atelier-layout {
+    padding-bottom: 4.5rem;
 }
 
 .footer-container {
@@ -822,6 +898,11 @@
     display: flex;
     min-width: 0;
     flex-direction: column;
+    transition: var(--transition-lujo);
+}
+
+.maison-lookbook-tarjeta:hover {
+    transform: translateY(-6px);
 }
 
 .maison-lookbook-imagen {
@@ -829,6 +910,14 @@
     overflow: hidden;
     background: var(--bg-crema);
     aspect-ratio: 3 / 4;
+    border: 1px solid var(--border-sutil);
+    border-radius: var(--radius-sm);
+    transition: var(--transition-lujo);
+}
+
+.maison-lookbook-tarjeta:hover .maison-lookbook-imagen {
+    border-color: var(--accent-dorado);
+    box-shadow: var(--shadow-tarjeta);
 }
 
 .maison-lookbook-imagen img {
@@ -836,11 +925,11 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 0.5s ease;
+    transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .maison-lookbook-tarjeta:hover .maison-lookbook-imagen img {
-    transform: scale(1.025);
+    transform: scale(1.05);
 }
 
 .maison-lookbook-etiqueta {
@@ -881,6 +970,8 @@
 }
 
 .maison-lookbook-ficha {
+    position: relative;
+    overflow: hidden;
     width: 100%;
     min-height: 2.8rem;
     justify-content: space-between;
@@ -889,12 +980,68 @@
     color: var(--text-invertido);
     font-size: 0.68rem;
     letter-spacing: 0.1em;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.maison-lookbook-ficha::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.35), rgba(255, 255, 255, 0.45), transparent);
+    pointer-events: none;
+    transform: translateX(0);
+}
+
+.maison-lookbook-ficha:hover::before {
+    transform: translateX(200%);
+    transition: transform 1.1s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .maison-lookbook-ficha:hover {
-    border-color: var(--text-secundario);
+    border-color: var(--accent-dorado, var(--text-secundario));
     background: var(--text-secundario);
 }
+
+.maison-lookbook-ficha:active {
+    transform: scale(0.96);
+}
+
+@keyframes desplegarSilueta {
+    0% {
+        opacity: 0;
+        transform: scale(0.95) translateY(16px);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes zoomSuavePrenda {
+    0% {
+        transform: scale(1.06);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.vista-ficha-prenda,
+.modal-confirmacion,
+.boceto-visualizador {
+    animation: desplegarSilueta 1.0s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.imagen-prenda-principal,
+.boceto-ilustracion svg,
+.maison-lookbook-imagen img {
+    animation: zoomSuavePrenda 1.5s ease-out;
+}
+
+
 
 /* Catálogo y ficha de prenda */
 .catalogo-encabezado > p,

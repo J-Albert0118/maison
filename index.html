@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Couture — Alta Costura</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="inicioStyle.css">
+</head>
+<body>
+
+  <main class="hero-editorial">
+    
+    <!-- Esquina Superior Izquierda: Año -->
+    <header class="hud-top-left">
+      <span class="etiqueta-marca">MAISON COUTURE</span>
+      <h2 id="coleccion-anio" class="anio-grande fade-texto">2026</h2>
+    </header>
+
+    <!-- Botón de Sonido Pasarela (Esquina Superior Derecha) -->
+    <button id="btn-sonido-pasarela" class="btn-sonido-pasarela">SONIDO: OFF</button>
+    <audio id="musica-pasarela" src="recursos/songs/MUSICA para PASARELAS de MODA 2022.mp3" loop preload="auto"></audio>
+
+    <!-- Carrusel en Diagonal (Inferior Izquierda -> Superior Derecha) -->
+    <div class="diagonal-viewport">
+      <div class="diagonal-pista">
+        <!-- Bloque 1 de prendas y colecciones -->
+        <div class="prenda-card">
+          <img src="recursos/imagenes/Colección Gala I - Alta Noche.jpeg" alt="Colección Gala I">
+          <div class="prenda-info"><span>GALA I · ALTA NOCHE</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/prendas/gala_01_frontal.jpeg" alt="Gala 01">
+          <div class="prenda-info"><span>GALA NO. 01</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/Colección Gala II - Alta Sastrería & Vanguardia.jpeg" alt="Colección Gala II">
+          <div class="prenda-info"><span>GALA II · VANGUARDIA</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/prendas/novia_01_frontal.jpg" alt="Novia 01">
+          <div class="prenda-info"><span>NOVIA NO. 01</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/Colección Novia - Romance Clásico.jpeg" alt="Novia Romance Clásico">
+          <div class="prenda-info"><span>NOVIA · ROMANCE CLÁSICO</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/prendas/Emerald Velvet Gown.jpeg" alt="Emerald Velvet">
+          <div class="prenda-info"><span>EMERALD VELVET</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/Colección Novia - Minimalismo & Vanguardia.jpeg" alt="Novia Minimalismo">
+          <div class="prenda-info"><span>NOVIA · MINIMALISMO</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/prendas/quince_01_frontal.jpeg" alt="Quince 01">
+          <div class="prenda-info"><span>QUINCE NO. 01</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/Colección Quince I - Sueños de Fantasía.jpeg" alt="Quince Sueños de Fantasía">
+          <div class="prenda-info"><span>QUINCE I · FANTASÍA</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/prendas/Ruby Satin Gown.jpg" alt="Ruby Satin">
+          <div class="prenda-info"><span>RUBY SATIN</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/Colección Quince II - Reina de la Noche.jpeg" alt="Quince Reina de la Noche">
+          <div class="prenda-info"><span>QUINCE II · REINA</span></div>
+        </div>
+
+        <!-- Bloque 2 duplicado para bucle infinito fluido -->
+        <div class="prenda-card">
+          <img src="recursos/imagenes/Colección Gala I - Alta Noche.jpeg" alt="Colección Gala I">
+          <div class="prenda-info"><span>GALA I · ALTA NOCHE</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/prendas/gala_01_frontal.jpeg" alt="Gala 01">
+          <div class="prenda-info"><span>GALA NO. 01</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/Colección Gala II - Alta Sastrería & Vanguardia.jpeg" alt="Colección Gala II">
+          <div class="prenda-info"><span>GALA II · VANGUARDIA</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/prendas/novia_01_frontal.jpg" alt="Novia 01">
+          <div class="prenda-info"><span>NOVIA NO. 01</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/Colección Novia - Romance Clásico.jpeg" alt="Novia Romance Clásico">
+          <div class="prenda-info"><span>NOVIA · ROMANCE CLÁSICO</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/prendas/Emerald Velvet Gown.jpeg" alt="Emerald Velvet">
+          <div class="prenda-info"><span>EMERALD VELVET</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/Colección Novia - Minimalismo & Vanguardia.jpeg" alt="Novia Minimalismo">
+          <div class="prenda-info"><span>NOVIA · MINIMALISMO</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/prendas/quince_01_frontal.jpeg" alt="Quince 01">
+          <div class="prenda-info"><span>QUINCE NO. 01</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/Colección Quince I - Sueños de Fantasía.jpeg" alt="Quince Sueños de Fantasía">
+          <div class="prenda-info"><span>QUINCE I · FANTASÍA</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/prendas/Ruby Satin Gown.jpg" alt="Ruby Satin">
+          <div class="prenda-info"><span>RUBY SATIN</span></div>
+        </div>
+        <div class="prenda-card">
+          <img src="recursos/imagenes/Colección Quince II - Reina de la Noche.jpeg" alt="Quince Reina de la Noche">
+          <div class="prenda-info"><span>QUINCE II · REINA</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Esquina Inferior Derecha: Nombre de la Colección -->
+    <footer class="hud-bottom-right">
+      <p class="subtitulo-atelier">HAUTE COUTURE & ATELIER</p>
+      <h1 id="coleccion-nombre" class="titulo-coleccion fade-texto">COLECCIÓN GALA · ALTA NOCHE</h1>
+      <a href="pages/coleccion.html" class="btn-explorar">EXPLORAR CATÁLOGO</a>
+    </footer>
+
+  </main>
+
+  <script>
+    const colecciones = [
+      { anio: "2026", nombre: "COLECCIÓN GALA · ALTA NOCHE" },
+      { anio: "2026", nombre: "COLECCIÓN NOVIA · ROMANCE CLÁSICO" },
+      { anio: "2025", nombre: "COLECCIÓN QUINCE · SUEÑOS DE FANTASÍA" }
+    ];
+
+    let indice = 0;
+    const elAnio = document.getElementById("coleccion-anio");
+    const elNombre = document.getElementById("coleccion-nombre");
+
+    setInterval(() => {
+      elAnio.style.opacity = 0;
+      elNombre.style.opacity = 0;
+
+      setTimeout(() => {
+        indice = (indice + 1) % colecciones.length;
+        elAnio.textContent = colecciones[indice].anio;
+        elNombre.textContent = colecciones[indice].nombre;
+        elAnio.style.opacity = 1;
+        elNombre.style.opacity = 1;
+      }, 600);
+    }, 5000);
+
+    // --- Control de Sonido Pasarela ---
+    const btnSonido = document.getElementById("btn-sonido-pasarela");
+    const audioPasarela = document.getElementById("musica-pasarela");
+    audioPasarela.volume = 0.45;
+
+    btnSonido.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (audioPasarela.paused) {
+        audioPasarela.play();
+        btnSonido.textContent = "SONIDO: ON";
+        btnSonido.classList.add("activo");
+      } else {
+        audioPasarela.pause();
+        btnSonido.textContent = "SONIDO: OFF";
+        btnSonido.classList.remove("activo");
+      }
+    });
+
+    // --- Transición de salida hacia el catálogo ---
+    const btnExplorar = document.querySelector(".btn-explorar");
+    if (btnExplorar) {
+      btnExplorar.addEventListener("click", (e) => {
+        e.preventDefault();
+        document.body.classList.add("saliendo");
+
+        const reproduciendoAudio = audioPasarela && !audioPasarela.paused;
+
+        if (reproduciendoAudio) {
+          const fadeInterval = setInterval(() => {
+            if (audioPasarela.volume > 0.05) {
+              audioPasarela.volume -= 0.05;
+            } else {
+              clearInterval(fadeInterval);
+              audioPasarela.pause();
+            }
+          }, 30);
+        }
+
+        setTimeout(() => {
+          window.location.href = reproduciendoAudio 
+            ? "pages/coleccion.html?audio=on" 
+            : "pages/coleccion.html";
+        }, 600);
+      });
+    }
+  </script>
+
+</body>
+</html>

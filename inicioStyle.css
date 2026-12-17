@@ -1,0 +1,243 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- TRANSICIÓN DE SALIDA EDITORIAL --- */
+body {
+  opacity: 1;
+  transition: opacity 0.65s ease;
+}
+
+body.saliendo {
+  opacity: 0;
+}
+
+.hero-editorial {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(circle at 50% 50%, #262019 0%, #11100F 82%);
+  overflow: hidden;
+}
+
+/* --- TEXTOS EN LAS ESQUINAS --- */
+.hud-top-left {
+  position: fixed;
+  top: 2.8rem;
+  left: 3.5rem;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.etiqueta-marca {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.35em;
+  color: #C9A96E;
+  margin-bottom: 0.3rem;
+}
+
+.anio-grande {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(3.2rem, 6vw, 5.2rem);
+  font-weight: 400;
+  line-height: 1;
+  color: #F7F3EB;
+  letter-spacing: 0.05em;
+}
+
+.hud-bottom-right {
+  position: fixed;
+  bottom: 2.8rem;
+  right: 3.5rem;
+  z-index: 20;
+  text-align: right;
+}
+
+.subtitulo-atelier {
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  color: #C9A96E;
+  margin-bottom: 0.5rem;
+}
+
+.titulo-coleccion {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.8rem, 3.2vw, 2.8rem);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  color: #F7F3EB;
+  margin-bottom: 1.4rem;
+}
+
+.fade-texto {
+  transition: opacity 0.6s ease;
+}
+
+.btn-explorar {
+  display: inline-block;
+  padding: 0.85rem 2.2rem;
+  border: 1px solid #C9A96E;
+  color: #F7F3EB;
+  text-decoration: none;
+  font-size: 0.72rem;
+  letter-spacing: 0.25em;
+  transition: all 0.35s ease;
+}
+
+.btn-explorar:hover {
+  background-color: #C9A96E;
+  color: #11100F;
+}
+
+/* --- BOTÓN DE SONIDO PASARELA --- */
+.btn-sonido-pasarela {
+  position: fixed;
+  top: 2.8rem;
+  right: 3.5rem;
+  z-index: 25;
+  background: rgba(17, 16, 15, 0.75);
+  border: 1px solid rgba(201, 169, 110, 0.5);
+  color: #C9A96E;
+  padding: 0.6rem 1.2rem;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.25em;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: all 0.35s ease;
+}
+
+.btn-sonido-pasarela:hover {
+  background-color: rgba(201, 169, 110, 0.15);
+  border-color: #C9A96E;
+  color: #F7F3EB;
+}
+
+.btn-sonido-pasarela.activo {
+  background-color: rgba(201, 169, 110, 0.25);
+  border-color: #C9A96E;
+  color: #F7F3EB;
+  box-shadow: 0 0 15px rgba(201, 169, 110, 0.25);
+}
+
+/* --- CARRUSEL EN DIAGONAL --- */
+.diagonal-viewport {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+  /* Máscara para que los vestidos se desvanezcan antes de tocar los textos */
+  -webkit-mask-image: radial-gradient(ellipse 68% 68% at 50% 50%, #000 45%, transparent 95%);
+  mask-image: radial-gradient(ellipse 68% 68% at 50% 50%, #000 45%, transparent 95%);
+}
+
+.diagonal-pista {
+  display: flex;
+  gap: 2.5rem;
+  width: max-content;
+  /* Inclinación de inferior izquierda a superior derecha */
+  transform: rotate(-26deg);
+  animation: desfilarDiagonal 42s linear infinite;
+}
+
+.diagonal-pista:hover {
+  animation-play-state: paused;
+}
+
+@keyframes desfilarDiagonal {
+  0% {
+    transform: rotate(-26deg) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: rotate(-26deg) translate3d(-50%, 0, 0);
+  }
+}
+
+.prenda-card {
+  position: relative;
+  width: 230px;
+  height: 350px;
+  flex-shrink: 0;
+  border: 1px solid rgba(201, 169, 110, 0.38);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.65);
+  overflow: hidden;
+  background-color: #1C1916;
+  cursor: pointer;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), 
+              border-color 0.45s ease, 
+              box-shadow 0.45s ease, 
+              opacity 0.45s ease, 
+              filter 0.45s ease;
+}
+
+/* Atenúa las demás prendas cuando pasas el cursor sobre la pasarela */
+.diagonal-pista:hover .prenda-card {
+  opacity: 0.45;
+  filter: grayscale(35%);
+}
+
+/* Resalta y eleva la prenda seleccionada */
+.diagonal-pista .prenda-card:hover {
+  opacity: 1;
+  filter: grayscale(0%);
+  transform: scale(1.08) translateY(-10px);
+  border-color: #C9A96E;
+  box-shadow: 0 25px 55px rgba(201, 169, 110, 0.28);
+  z-index: 15;
+}
+
+.prenda-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Zoom sutil interno en la tela del vestido al pasar el cursor */
+.prenda-card:hover img {
+  transform: scale(1.05);
+}
+
+.prenda-info {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 1.8rem 1rem 0.8rem;
+  background: linear-gradient(to top, rgba(17, 16, 15, 0.92), transparent);
+  font-size: 0.65rem;
+  letter-spacing: 0.22em;
+  color: #E8D8B9;
+  transition: color 0.35s ease, padding-bottom 0.35s ease;
+}
+
+.prenda-card:hover .prenda-info {
+  color: #FFFFFF;
+  padding-bottom: 1.1rem;
+}
+
+/* --- RESPONSIVO --- */
+@media (max-width: 768px) {
+  .hud-top-left {
+    top: 1.8rem;
+    left: 1.8rem;
+  }
+  .btn-sonido-pasarela {
+    top: 1.8rem;
+    right: 1.8rem;
+  }
+  .hud-bottom-right {
+    bottom: 1.8rem;
+    right: 1.8rem;
+    left: 1.8rem;
+  }
+  .prenda-card {
+    width: 170px;
+    height: 260px;
+  }
+}

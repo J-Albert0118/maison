@@ -1,0 +1,201 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison Élégance | Alta Costura & Atelier Privé</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body class="maison-app-body">
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <main id="main-content" class="maison-main-viewport" tabindex="-1">
+        <section class="maison-hero-portada">
+            <div class="hero-portada-bg-wrapper">
+                <img src="../recursos/imagenes/ImgPortada.jpg" alt="Maison Élégance Alta Costura" class="hero-portada-img" />
+                <div class="hero-portada-overlay"></div>
+            </div>
+
+            <header class="maison-header-flotante" role="banner">
+                <div class="header-container-flotante">
+                    <a href="../index.html" class="maison-logo-brand" title="Regresar a Portada — Maison Couture">
+                        <span class="brand-title">MAISON ÉLÉGANCE</span>
+                    </a>
+
+                    <nav class="maison-nav-principal" aria-label="Navegación principal">
+                        <button type="button" class="nav-link" data-nav="maison">Maison</button>
+                        <button type="button" class="nav-link" data-nav="colecciones">Colecciones</button>
+                        <button type="button" class="nav-link" data-nav="catalogo">Catálogo</button>
+                        <button type="button" class="nav-link" data-nav="atelier">Atelier</button>
+                        <button type="button" class="nav-link" data-nav="editorial">Editorial</button>
+                        <button type="button" class="nav-link" data-nav="salonPrivado">Salón Privado</button>
+                        <button type="button" class="nav-link" data-nav="innovacion">Innovación</button>
+                        <button type="button" class="nav-link" data-nav="miMaison">Mi Maison</button>
+                    </nav>
+
+                    <div class="header-acciones-portal">
+                        <button type="button" id="btn-backstage" class="btn-backstage-trigger" aria-label="Abrir panel Backstage">
+                            <span>Backstage</span>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <div class="hero-portada-contenido">
+                <span class="badge badge-champan">Haute Couture & Atelier</span>
+                <h1 class="titulo-hero-portada">El Arte de la Alta Costura a Medida</h1>
+                <p class="subtitulo-hero-portada">Piezas exclusivas confeccionadas con maestría artesanal y siluetas atemporales.</p>
+                <div class="hero-portada-acciones">
+                    <button type="button" class="btn-primario" data-nav="catalogo">Explorar Colección</button>
+                    <button type="button" class="btn-couture" data-nav="atelier">Atelier Privé</button>
+                </div>
+            </div>
+        </section>
+
+        <div id="contenedor-principal" class="contenedor-vistas-spa">
+            <!-- Vistas dinámicas inyectadas por GestorVistas -->
+        </div>
+    </main>
+
+    <footer class="maison-footer-global" role="contentinfo">
+        <!-- Audio y Control de Música Ambiental Atelier -->
+        <audio id="musica-atelier" src="../recursos/songs/Luxury Fashion Show Music - Deep House Runway Music 2026 Mix & Catwalk of MIU MIU Store [QgwrmgKIS1A].mp3" loop preload="auto"></audio>
+        <audio id="musica-elevador" src="../recursos/songs/Elevator Music (Kevin MacLeod) - Background Music (HD).mp3" loop preload="auto"></audio>
+        <button type="button" id="btn-audio-atelier" class="btn-audio-atelier" aria-label="Activar o desactivar sonido de pasarela">ATELIER AUDIO: OFF</button>
+
+        <div class="footer-container">
+            <p>&copy; 2026 Maison Élégance. Alta Costura, Atelier y Sastrería a Medida.</p>
+            <div class="footer-links">
+                <a href="#" data-nav="editorial">Editorial</a>
+                <a href="#" data-nav="salonPrivado">Contacto y Citas</a>
+                <a href="#" data-nav="backstage">Backstage</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const audioAtelier = document.getElementById("musica-atelier");
+        const audioElevador = document.getElementById("musica-elevador");
+        const btnAudio = document.getElementById("btn-audio-atelier");
+
+        if (audioAtelier && audioElevador && btnAudio) {
+          audioAtelier.volume = 0.35;
+          audioElevador.volume = 0.35;
+
+          const urlParams = new URLSearchParams(window.location.search);
+          const forceAudioOn = urlParams.get('audio') === 'on';
+          let audioEncendido = forceAudioOn;
+          let vistaActualSPA = "maison";
+
+          const actualizarBotonAudio = (reproduciendo) => {
+            audioEncendido = reproduciendo;
+            btnAudio.textContent = reproduciendo ? "ATELIER AUDIO: ON" : "ATELIER AUDIO: OFF";
+            if (reproduciendo) {
+              btnAudio.classList.add("activo");
+            } else {
+              btnAudio.classList.remove("activo");
+            }
+          };
+
+          if (forceAudioOn) {
+            actualizarBotonAudio(true);
+          }
+
+          const aplicarEstadoAudioSegunVista = async (nuevaVista) => {
+            vistaActualSPA = nuevaVista;
+            try {
+              if (!audioEncendido) return;
+
+              if (nuevaVista === "atelier") {
+                if (!audioAtelier.paused) {
+                  audioAtelier.pause();
+                }
+                audioElevador.currentTime = 0;
+                await audioElevador.play();
+              } else {
+                if (!audioElevador.paused) {
+                  audioElevador.pause();
+                  audioElevador.currentTime = 0;
+                }
+                if (audioAtelier.paused) {
+                  await audioAtelier.play();
+                }
+              }
+            } catch (e) {
+              console.log("Transición de audio automática bloqueada o pausada:", e);
+            }
+          };
+
+          const toggleAudioGeneral = async () => {
+            try {
+              if (!audioEncendido) {
+                actualizarBotonAudio(true);
+                if (vistaActualSPA === "atelier") {
+                  audioElevador.currentTime = 0;
+                  await audioElevador.play();
+                } else {
+                  await audioAtelier.play();
+                }
+              } else {
+                actualizarBotonAudio(false);
+                if (!audioAtelier.paused) audioAtelier.pause();
+                if (!audioElevador.paused) {
+                  audioElevador.pause();
+                  audioElevador.currentTime = 0;
+                }
+              }
+            } catch (e) {
+              console.log("Control manual de audio bloqueado o pausado:", e);
+            }
+          };
+
+          btnAudio.addEventListener("click", (e) => {
+            e.stopPropagation();
+            toggleAudioGeneral();
+          });
+
+          const observer = new MutationObserver(() => {
+            const container = document.getElementById("contenedor-principal");
+            if (container) {
+              const esAtelier = container.querySelector(".atelier-layout") !== null;
+              if (esAtelier && vistaActualSPA !== "atelier") {
+                aplicarEstadoAudioSegunVista("atelier");
+              } else if (!esAtelier && vistaActualSPA === "atelier") {
+                aplicarEstadoAudioSegunVista("maison");
+              }
+            }
+          });
+
+          const contenedorSpa = document.getElementById("contenedor-principal");
+          if (contenedorSpa) {
+            observer.observe(contenedorSpa, { childList: true, subtree: true });
+          }
+
+          document.querySelectorAll("[data-nav]").forEach(el => {
+            el.addEventListener("click", () => {
+              const destino = el.getAttribute("data-nav");
+              aplicarEstadoAudioSegunVista(destino);
+            });
+          });
+
+          audioAtelier.play().then(() => {
+            actualizarBotonAudio(true);
+          }).catch(() => {
+            const activarEnPrimerClick = () => {
+              actualizarBotonAudio(true);
+              aplicarEstadoAudioSegunVista(vistaActualSPA);
+            };
+
+            document.addEventListener("click", activarEnPrimerClick, { once: true });
+            document.addEventListener("keydown", activarEnPrimerClick, { once: true });
+          });
+        }
+      });
+    </script>
+
+    <script type="module" src="../js/app.js" defer></script>
+</body>
+</html>
